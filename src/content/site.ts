@@ -242,8 +242,8 @@ export const meta: Record<Locale, Record<PageKey, { title: string; description: 
       description: "Explore four core SINOQI product lines: PVC ceiling panels, WPC wall panels, UV marble sheets and SPC flooring.",
     },
     "pvc-ceiling-panel": {
-      title: "PVC Ceiling Panels Manufacturer in China | SINOQI",
-      description: "Source PVC ceiling panels for wholesale and distribution with 25/30 cm regular widths, 100-piece MOQ per design and color, finish options and sample support.",
+      title: "PVC Ceiling Panels Manufacturer & Supplier | SINOQI",
+      description: "Source 25 cm and 30 cm PVC ceiling panels in printed, hot-stamped and laminated finishes. Request samples, OEM review and a custom quotation.",
     },
     "wpc-wall-panel": {
       title: "WPC Wall Panel Manufacturer in China | SINOQI",

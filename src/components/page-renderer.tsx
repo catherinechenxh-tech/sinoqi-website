@@ -3,6 +3,7 @@ import Link from "next/link";
 import { CatalogRequestForm } from "@/components/catalog-request-form";
 import { ContactInquiryForm } from "@/components/contact-inquiry-form";
 import { InquiryForm } from "@/components/inquiry-form";
+import { PvcCeilingEnglishProductPage } from "@/components/pvc-ceiling-product-page";
 import { SpcFlooringPage } from "@/components/spc-flooring-page";
 import { UvMarbleSheetPage } from "@/components/uv-marble-sheet-page";
 import { blogPosts, localizedBlogPostPath } from "@/content/blog";
@@ -565,6 +566,7 @@ const productConfig: Record<Extract<PageKey, "pvc-ceiling-panel" | "wpc-wall-pan
 };
 
 function PvcCeilingProductPage({ locale }: { locale: Locale }) {
+  if (locale === "en") return <PvcCeilingEnglishProductPage />;
   const es = locale === "es";
   const quoteHref = `${localizedPath("contact", locale)}#inquiry`;
   const canonicalUrl = new URL(localizedPath("pvc-ceiling-panel", locale), SITE_ORIGIN).toString();
