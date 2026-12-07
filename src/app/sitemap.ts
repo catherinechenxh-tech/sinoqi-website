@@ -3,11 +3,16 @@ import { blogPostLocales, blogPosts, localizedBlogPostPath } from "@/content/blo
 import { localizedPath, OUTDOOR_WPC_PATH, pageSlugs, type PageKey } from "@/content/site";
 import { SITE_ORIGIN } from "@/lib/site-url";
 
+const SITE_CONTENT_LAST_MODIFIED = new Date("2026-11-21T04:13:49.275Z");
+const pageLastModified: Partial<Record<PageKey, Date>> = {
+  "pvc-ceiling-panel": new Date("2026-11-24T00:00:00.000Z"),
+};
+
 export default function sitemap(): MetadataRoute.Sitemap {
   const keys: PageKey[] = ["home", ...pageSlugs];
   const pages = keys.flatMap((key) => (["es", "en"] as const).map((locale) => ({
     url: new URL(localizedPath(key, locale), SITE_ORIGIN).toString(),
-    lastModified: new Date(),
+    lastModified: pageLastModified[key] ?? SITE_CONTENT_LAST_MODIFIED,
     changeFrequency: key === "home" ? "weekly" as const : "monthly" as const,
     priority: key === "home" ? 1 : key === "contact" ? 0.9 : 0.8,
     alternates: {
@@ -33,7 +38,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
 
   const outdoorWpcPage = {
     url: new URL(OUTDOOR_WPC_PATH, SITE_ORIGIN).toString(),
-    lastModified: new Date(),
+    lastModified: SITE_CONTENT_LAST_MODIFIED,
     changeFrequency: "monthly" as const,
     priority: 0.9,
   };

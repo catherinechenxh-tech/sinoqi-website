@@ -243,7 +243,7 @@ export const meta: Record<Locale, Record<PageKey, { title: string; description: 
     },
     "pvc-ceiling-panel": {
       title: "PVC Ceiling Panels Manufacturer & Supplier | SINOQI",
-      description: "Source 25 cm and 30 cm PVC ceiling panels in printed, hot-stamped and laminated finishes. Request samples, OEM review and a custom quotation.",
+      description: "Source 20 cm, 25 cm and 30 cm PVC ceiling panels in printed, hot-stamped and laminated finishes. Request samples, OEM review and a custom quotation.",
     },
     "wpc-wall-panel": {
       title: "WPC Wall Panel Manufacturer in China | SINOQI",
