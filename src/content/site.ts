@@ -188,8 +188,8 @@ export const meta: Record<Locale, Record<PageKey, { title: string; description: 
       description: "Explore las cuatro líneas principales de SINOQI: paneles de techo PVC, paneles de pared WPC, láminas de mármol UV y pisos SPC.",
     },
     "pvc-ceiling-panel": {
-      title: "Fabricante de Paneles de Techo PVC en China | SINOQI",
-      description: "Paneles de techo PVC para importadores y distribuidores: anchos habituales de 25/30 cm, MOQ de 100 piezas por diseño y color, acabados y muestras.",
+      title: "Paneles de Techo PVC para Importadores | SINOQI",
+      description: "Paneles de techo PVC de 20, 25 y 30 cm para importadores y distribuidores, con acabados impresos, laminados, muestras y revisión OEM.",
     },
     "wpc-wall-panel": {
       title: "Fabricante de paneles de pared WPC | SINOQI",
