@@ -1271,7 +1271,6 @@ function ManufacturingPage({ locale }: { locale: Locale }) {
     [asset.pvcProduction, es ? "Producción de paneles PVC" : "PVC panel production"],
     [asset.wpcProduction, es ? "Producción de paneles WPC" : "WPC panel production"],
     [asset.uvProduction, es ? "Preparación de láminas UV" : "UV sheet preparation"],
-    ["/assets/manufacturing-uv-sheet-handling.jpg", es ? "Manipulación de láminas UV en el taller" : "UV sheet handling in the workshop"],
   ];
   const shippingGallery = [
     ["/assets/manufacturing-wpc-warehouse.jpg", es ? "Paneles WPC para exteriores embalados en almacén" : "Packed outdoor WPC panels in storage"],
