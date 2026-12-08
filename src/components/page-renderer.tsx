@@ -1225,6 +1225,33 @@ const manufacturingVideos = [
       es: "Línea de producción de paneles WPC para interiores",
     },
   },
+  {
+    id: "outdoor-wpc-production",
+    src: "/assets/wpc-outdoor-panel-production-line.mp4",
+    poster: "/assets/outdoor-wpc-production-poster.jpg",
+    title: {
+      en: "Outdoor WPC Panel Production Line",
+      es: "Línea de producción de paneles WPC para exteriores",
+    },
+  },
+  {
+    id: "uv-marble-production",
+    src: "/assets/uv-marble-sheet-production-line.mp4",
+    poster: "/assets/uv-marble-production-poster.jpg",
+    title: {
+      en: "UV Marble Sheet Production Line",
+      es: "Línea de producción de láminas UV efecto mármol",
+    },
+  },
+  {
+    id: "pvc-ceiling-production-stack",
+    src: "/assets/pvc-ceiling-panel-production-stack.mp4",
+    poster: "/assets/pvc-ceiling-production-stack-poster.jpg",
+    title: {
+      en: "PVC Ceiling Panels After Production",
+      es: "Paneles de techo PVC después de la producción",
+    },
+  },
 ];
 
 function ManufacturingPage({ locale }: { locale: Locale }) {
