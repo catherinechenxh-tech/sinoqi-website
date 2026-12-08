@@ -1252,6 +1252,16 @@ const manufacturingVideos = [
       es: "Paneles de techo PVC después de la producción",
     },
   },
+  {
+    id: "spc-flooring-production-packaging",
+    src: "/assets/spc-flooring-production-packaging-en.mp4",
+    spanishSrc: "/assets/spc-flooring-production-packaging-es.mp4",
+    poster: "/assets/spc-flooring-production-packaging-poster.jpg",
+    title: {
+      en: "SPC Flooring Production & Automated Packaging",
+      es: "Producción y embalaje automatizado de pisos SPC",
+    },
+  },
 ];
 
 function ManufacturingPage({ locale }: { locale: Locale }) {
@@ -1271,12 +1281,12 @@ function ManufacturingPage({ locale }: { locale: Locale }) {
         <div className="container">
           <SectionTitle title={es ? "Videos de líneas de producción" : "Production Line Videos"} />
           <div className="manufacturing-videos__grid">
-            {manufacturingVideos.map(({ id, src, poster, title }) => (
+            {manufacturingVideos.map(({ id, src, spanishSrc, poster, title }) => (
               <article id={id} key={id}>
                 <h3 id={id + "-title"}>{title[locale]}</h3>
                 <video controls playsInline preload="none" poster={poster} aria-labelledby={id + "-title"}>
-                  <source src={src} type="video/mp4" />
-                  <track kind="captions" src={`/assets/${id}.${locale}.vtt`} srcLang={locale} label={es ? "Español" : "English"} default />
+                  <source src={es && spanishSrc ? spanishSrc : src} type="video/mp4" />
+                  {!spanishSrc && <track kind="captions" src={`/assets/${id}.${locale}.vtt`} srcLang={locale} label={es ? "Español" : "English"} default />}
                 </video>
               </article>
             ))}
