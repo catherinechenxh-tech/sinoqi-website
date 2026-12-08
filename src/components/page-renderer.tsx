@@ -1215,6 +1215,18 @@ function ProductPage({ locale, page }: { locale: Locale; page: keyof typeof prod
   );
 }
 
+const manufacturingVideos = [
+  {
+    id: "interior-wpc-production",
+    src: "/assets/wpc-wall-panel-production-line.mp4",
+    poster: "/assets/wpc-interior-production-poster.jpg",
+    title: {
+      en: "Interior WPC Wall Panel Production Line",
+      es: "Línea de producción de paneles WPC para interiores",
+    },
+  },
+];
+
 function ManufacturingPage({ locale }: { locale: Locale }) {
   const es = locale === "es";
   const gallery = [
@@ -1228,6 +1240,22 @@ function ManufacturingPage({ locale }: { locale: Locale }) {
       <Hero locale={locale} eyebrow={tx(locale, shared.eyebrow)} title={es ? "Fabricación de materiales decorativos con soporte comercial" : "Decorative materials manufacturing with commercial support"} body={es ? "Instalaciones propias de SINOQI para producción, almacenamiento, preparación de pedidos y carga de contenedores." : "SINOQI-owned facilities for production, warehousing, order preparation and container loading."} image={asset.factory} imageAlt={es ? "Paneles de techo PVC en producción SINOQI" : "PVC ceiling panels in SINOQI production"} chips={es ? ["29.220 m²", "110 empleados", "300 × 40HQ/mes"] : ["29,220 m²", "110 employees", "300 × 40HQ/month"]} />
       <FactStrip locale={locale} />
       <section className="section"><div className="container"><SectionTitle eyebrow={es ? "Evidencia de fabricación" : "Manufacturing evidence"} title={es ? "Producción, almacén y carga en un mismo flujo" : "Production, warehouse and loading in one flow"} body={es ? "Las imágenes siguientes pertenecen a instalaciones propias confirmadas por SINOQI. La capacidad se aplica al conjunto de líneas de producto y se planifica por pedido." : "The following images are confirmed as SINOQI-owned facilities. Capacity applies across the product portfolio and is scheduled by order."} /><div className="gallery-grid">{gallery.map(([src, alt], i) => <figure className={i === 0 ? "gallery-card gallery-card--wide" : "gallery-card"} key={src}><Image src={src} alt={alt} fill sizes="(max-width: 800px) 100vw, 50vw" /><figcaption>{alt}</figcaption></figure>)}</div></div></section>
+      <section className="section manufacturing-videos" id="production-videos">
+        <div className="container">
+          <SectionTitle title={es ? "Videos de líneas de producción" : "Production Line Videos"} />
+          <div className="manufacturing-videos__grid">
+            {manufacturingVideos.map(({ id, src, poster, title }) => (
+              <article id={id} key={id}>
+                <h3 id={id + "-title"}>{title[locale]}</h3>
+                <video controls playsInline preload="none" poster={poster} aria-labelledby={id + "-title"}>
+                  <source src={src} type="video/mp4" />
+                  <track kind="captions" src={`/assets/${id}.${locale}.vtt`} srcLang={locale} label={es ? "Español" : "English"} default />
+                </video>
+              </article>
+            ))}
+          </div>
+        </div>
+      </section>
       <section className="section section--tint"><div className="container"><SectionTitle eyebrow={es ? "Control comercial" : "Commercial control"} title={es ? "Qué confirmamos antes de producir" : "What we confirm before production"} align="center" /><div className="value-grid">{(es ? [["Producto", "Serie, formato, diseño y cantidad."], ["Muestra", "Referencia física aprobada cuando corresponde."], ["Pedido", "Precio, MOQ, depósito y plazo aplicable."], ["Entrega", "Embalaje, carga y documentación acordada."]] : [["Product", "Series, format, design and quantity."], ["Sample", "Approved physical reference where applicable."], ["Order", "Price, MOQ, deposit and applicable lead time."], ["Delivery", "Agreed packing, loading and documentation."]]).map(([title, body]) => <article key={title}><span className="value-dot" /><h3>{title}</h3><p>{body}</p></article>)}</div></div></section>
       <CtaBand locale={locale} />
     </>
