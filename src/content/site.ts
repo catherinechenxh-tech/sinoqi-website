@@ -42,6 +42,7 @@ export const localizedPath = (key: PageKey, locale: Locale) => {
 };
 
 export const OUTDOOR_WPC_PATH = "/en/outdoor-wpc-wall-panel/";
+export const OUTDOOR_WPC_ES_PATH = "/outdoor-wpc-wall-panel/";
 
 export const asset = {
   logo: "/assets/logo.jpg",
@@ -109,11 +110,11 @@ export const products: Array<{
     key: "wpc-wall-panel",
     image: asset.wpc,
     es: {
-      name: "Panel de pared WPC",
+      name: "Panel de pared WPC para interiores",
       summary: "Perfiles decorativos para proyectos interiores residenciales y comerciales.",
     },
     en: {
-      name: "WPC Wall Panel",
+      name: "Indoor WPC Wall Panel",
       summary: "Decorative profiles for residential and commercial interior projects.",
     },
   },
@@ -188,7 +189,7 @@ export const meta: Record<Locale, Record<PageKey, { title: string; description: 
       description: "Explore las cuatro líneas principales de SINOQI: paneles de techo PVC, paneles de pared WPC, láminas de mármol UV y pisos SPC.",
     },
     "pvc-ceiling-panel": {
-      title: "Paneles de Techo PVC para Importadores | SINOQI",
+      title: "Paneles de PVC para Cielo Raso y Techo | SINOQI",
       description: "Paneles de techo PVC de 20, 25 y 30 cm para importadores y distribuidores, con acabados impresos, laminados, muestras y revisión OEM.",
     },
     "wpc-wall-panel": {

@@ -20,6 +20,7 @@ import {
   localizedPath,
   navigation,
   OUTDOOR_WPC_PATH,
+  OUTDOOR_WPC_ES_PATH,
   products,
   productImageAlt,
   type Locale,
@@ -110,7 +111,9 @@ function normalizePath(path: string) {
 
 function languagePath(pathname: string, targetLocale: Locale) {
   const normalized = normalizePath(pathname);
-  if (normalized === OUTDOOR_WPC_PATH && targetLocale === "es") return localizedPath("products", "es");
+  if (normalized === OUTDOOR_WPC_PATH || normalized === OUTDOOR_WPC_ES_PATH) {
+    return targetLocale === "es" ? OUTDOOR_WPC_ES_PATH : OUTDOOR_WPC_PATH;
+  }
   const currentLocale: Locale = normalized === "/en/" || normalized.startsWith("/en/") ? "en" : "es";
   const currentPost = blogPosts.find(
     (post) => normalizePath(localizedBlogPostPath(post.slug, currentLocale)) === normalized,
@@ -148,7 +151,8 @@ export function SiteShell({ locale, children }: { locale: Locale; children: Reac
   const alternatePath = languagePath(pathname, otherLocale);
 
   const isActive = (key: PageKey) => currentPath === normalizePath(localizedPath(key, locale));
-  const productsActive = isActive("products") || products.some((product) => isActive(product.key)) || currentPath === OUTDOOR_WPC_PATH;
+  const outdoorPath = locale === "es" ? OUTDOOR_WPC_ES_PATH : OUTDOOR_WPC_PATH;
+  const productsActive = isActive("products") || products.some((product) => isActive(product.key)) || currentPath === outdoorPath;
   const directNavigation = navigation[locale].filter(
     (item): item is { key: DirectNavigationKey; label: string } => item.key !== "products",
   );
@@ -353,6 +357,14 @@ export function SiteShell({ locale, children }: { locale: Locale; children: Reac
                             </span>
                           </Link>
                         ))}
+                          <Link className="mega-product" href={outdoorPath} aria-current={currentPath === outdoorPath ? "page" : undefined}>
+                            <Image alt="" height={72} sizes="96px" src={asset.outdoorWpcProfile} width={96} />
+                            <span className="mega-product__copy">
+                              <small>{locale === "es" ? "Muros exteriores" : "Exterior walls"}</small>
+                              <strong>{locale === "es" ? "Panel WPC para exteriores" : "Outdoor WPC Wall Panel"}</strong>
+                              <span>{locale === "es" ? "Revestimiento WPC para muros exteriores." : "Explore WPC cladding for exterior walls."}</span>
+                            </span>
+                          </Link>
                       </div>
                       <aside className="mega-menu__aside">
                         <span className="mega-menu__eyebrow">{t.sourcing}</span>
@@ -461,6 +473,10 @@ export function SiteShell({ locale, children }: { locale: Locale; children: Reac
                       <span>{product[locale].name}</span>
                     </Link>
                   ))}
+                    <Link href={outdoorPath} aria-current={currentPath === outdoorPath ? "page" : undefined}>
+                      <small>{locale === "es" ? "Muros exteriores" : "Exterior walls"}</small>
+                      <span>{locale === "es" ? "Panel WPC para exteriores" : "Outdoor WPC Wall Panel"}</span>
+                    </Link>
                 </div>
                 {directNavigation.slice(1).map((item) => (
                   <Link href={localizedPath(item.key, locale)} key={item.key} aria-current={isActive(item.key) ? "page" : undefined}>

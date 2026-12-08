@@ -15,6 +15,7 @@ import {
   company,
   localizedPath,
   OUTDOOR_WPC_PATH,
+  OUTDOOR_WPC_ES_PATH,
   products,
   productImageAlt,
   type Locale,
@@ -256,11 +257,9 @@ function HomePage({ locale }: { locale: Locale }) {
             body={es ? "Seleccione una categoría para revisar sus opciones iniciales y preparar una cotización basada en su demanda real." : "Choose a category to review the starting options and prepare a quotation around your actual demand."}
           />
           <ProductGrid locale={locale} />
-          {!es && (
-            <div className="section-actions">
-              <Link className="button button--outline" href={OUTDOOR_WPC_PATH}>Explore Outdoor WPC Wall Panel</Link>
-            </div>
-          )}
+          <div className="section-actions">
+            <Link className="button button--outline" href={es ? OUTDOOR_WPC_ES_PATH : OUTDOOR_WPC_PATH}>{es ? "Ver paneles WPC para exteriores" : "Explore Outdoor WPC Wall Panel"}</Link>
+          </div>
           <div className="hero__actions">
             <Link className="button button--orange" href={localizedPath("download", locale)}>
               {es ? "Descargar catálogo" : "Download Catalog"}
@@ -1107,7 +1106,11 @@ function ProductPage({ locale, page }: { locale: Locale; page: keyof typeof prod
             <p className="eyebrow">{es ? "Preparado para compradores B2B" : "Built for B2B buyers"}</p>
             <h2>{isPvc ? (es ? "Suministro de paneles de techo PVC desde China" : "China PVC ceiling panel supply for importers") : (es ? "Una cotización basada en su mercado" : "A quotation built around your market")}</h2>
             <p>{isPvc ? (es ? "Importadores, mayoristas y distribuidores pueden compartir el uso, ancho, longitud, diseño, cantidad, embalaje y destino. Revisaremos la viabilidad y prepararemos una configuración comercial clara." : "Importers, wholesalers and building-material distributors can share the use, width, length, design, quantity, packaging and destination. We will review feasibility and prepare a clear commercial configuration.") : (es ? "Comparta el uso previsto, el formato, el diseño, la cantidad y el destino. Nuestro equipo revisará la viabilidad y le devolverá una configuración comercial clara." : "Share the intended use, format, design, quantity and destination. Our team will review feasibility and return a clear commercial configuration.")}</p>
-            <Link className="button button--light" href={`${localizedPath("contact", locale)}#inquiry`}>{tx(locale, shared.quote)}</Link>
+            <div className="hero__actions">
+              <Link className="button button--light" href={`${localizedPath("contact", locale)}#inquiry`}>{tx(locale, shared.quote)}</Link>
+              {page === "spc-flooring" && <Link className="button button--outline-light" href={`${localizedPath("manufacturing", locale)}#spc-flooring-production-packaging`}>Ver producción y embalaje de pisos SPC</Link>}
+              {page === "wpc-wall-panel" && <Link className="button button--outline-light" href={OUTDOOR_WPC_ES_PATH}>Ver paneles WPC para exteriores</Link>}
+            </div>
           </div>
         </div>
       </section>

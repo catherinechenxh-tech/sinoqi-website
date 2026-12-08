@@ -1,6 +1,6 @@
 import type { MetadataRoute } from "next";
 import { blogPostLocales, blogPosts, localizedBlogPostPath } from "@/content/blog";
-import { localizedPath, OUTDOOR_WPC_PATH, pageSlugs, type PageKey } from "@/content/site";
+import { localizedPath, OUTDOOR_WPC_ES_PATH, OUTDOOR_WPC_PATH, pageSlugs, type PageKey } from "@/content/site";
 import { SITE_ORIGIN } from "@/lib/site-url";
 
 const SITE_CONTENT_LAST_MODIFIED = new Date("2026-11-21T04:13:49.275Z");
@@ -36,12 +36,13 @@ export default function sitemap(): MetadataRoute.Sitemap {
     },
   })));
 
-  const outdoorWpcPage = {
-    url: new URL(OUTDOOR_WPC_PATH, SITE_ORIGIN).toString(),
+  const outdoorWpcPages = [OUTDOOR_WPC_PATH, OUTDOOR_WPC_ES_PATH].map((path) => ({
+    url: new URL(path, SITE_ORIGIN).toString(),
+    alternates: { languages: { en: new URL(OUTDOOR_WPC_PATH, SITE_ORIGIN).toString(), es: new URL(OUTDOOR_WPC_ES_PATH, SITE_ORIGIN).toString() } },
     lastModified: SITE_CONTENT_LAST_MODIFIED,
     changeFrequency: "monthly" as const,
     priority: 0.9,
-  };
+  }));
 
-  return [...pages, outdoorWpcPage, ...posts];
+  return [...pages, ...outdoorWpcPages, ...posts];
 }

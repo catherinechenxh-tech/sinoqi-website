@@ -305,6 +305,7 @@ export function SpcFlooringPage() {
             <h2>Ready to prepare an SPC flooring RFQ?</h2>
             <p>Share the application, reference format, visual direction, quantity, packing preference and destination.</p>
             <Link className="button button--orange" href={quoteHref}>Request Quote</Link>
+            <Link className="spc-aside-link" href={`${localizedPath("manufacturing", "en")}#spc-flooring-production-packaging`}>Watch SPC production and automated packaging</Link>
             <Link className="spc-aside-link" href={localizedPath("faq", "en")}>View general buyer FAQ</Link>
           </aside>
         </div>
