@@ -1,6 +1,6 @@
 import Image from "next/image";
 import Link from "next/link";
-import { asset, company, localizedPath, OUTDOOR_WPC_PATH } from "@/content/site";
+import { asset, company, localizedPath, OUTDOOR_WPC_PATH, type Locale } from "@/content/site";
 import { SITE_ORIGIN } from "@/lib/site-url";
 import { createQuoteBasedPageSchema } from "@/lib/structured-data";
 
@@ -115,7 +115,7 @@ export function OutdoorWpcWallPanelPage() {
             <a className="outdoor-whatsapp-link" href={company.whatsappHref} target="_blank" rel="noreferrer">Discuss your requirement on WhatsApp <span aria-hidden="true">↗</span></a>
           </div>
           <div className="hero__media">
-            <Image src={asset.outdoorWpcHero} alt="Outdoor WPC wall panel profile with a wood-look surface" fill priority sizes="(max-width: 900px) 100vw, 48vw" />
+            <Image src="/assets/outdoor-wpc-hero-workshop.jpg" alt="Outdoor WPC wall panel production workshop" fill priority sizes="(max-width: 900px) 100vw, 48vw" />
             <div className="hero__media-card"><strong>B2B</strong><span>Exterior cladding sourcing</span></div>
           </div>
         </div>
@@ -209,7 +209,7 @@ export function OutdoorWpcWallPanelPage() {
         </div>
       </section>
 
-      <section className="section">
+      <section className="section" id="packing">
         <div className="container product-overview">
           <div>
             <SectionTitle
@@ -217,10 +217,7 @@ export function OutdoorWpcWallPanelPage() {
               title="Confirm the packing method with the selected order"
               body="Carton or plastic wrapping are the confirmed packing options. The final arrangement is checked against the selected profile, quantity and buyer request."
             />
-            <div className="outdoor-packing-grid">
-              <figure><Image src={asset.outdoorWpcPackingOne} alt="Outdoor WPC wall panels wrapped and secured on a pallet" fill sizes="(max-width: 900px) 50vw, 24vw" /></figure>
-              <figure><Image src={asset.outdoorWpcPackingTwo} alt="Plastic-wrapped outdoor WPC wall panels prepared for packing" fill sizes="(max-width: 900px) 50vw, 24vw" /></figure>
-            </div>
+            <OutdoorWpcPackingMedia locale="en" />
           </div>
           <aside className="spec-card">
             <h2>Prepare the RFQ</h2>
@@ -292,6 +289,42 @@ export function OutdoorWpcWallPanelPage() {
           </div>
         </div>
       </section>
+    </>
+  );
+}
+
+const outdoorWpcPackingVideos = [
+  { stem: "outdoor-wpc-first-generation-line", title: { en: "First-generation outdoor WPC production line", es: "Línea de producción WPC de primera generación" } },
+  { stem: "outdoor-wpc-film-packing", title: { en: "Plastic-film packing · 5 panels per bag", es: "Embalaje con película plástica · 5 paneles por bolsa" } },
+  { stem: "outdoor-wpc-carton-packing", title: { en: "Carton packing · 5 panels per carton", es: "Embalaje en cartón · 5 paneles por caja" } },
+];
+
+export function OutdoorWpcPackingMedia({ locale }: { locale: Locale }) {
+  const es = locale === "es";
+  return (
+    <>
+      <div className="outdoor-packing-grid">
+        <figure>
+          <Image src="/assets/outdoor-wpc-packing-bundles.jpg" alt={es ? "Paneles WPC agrupados con película transparente sobre un palé" : "Outdoor WPC panel bundles wrapped in clear film on a pallet"} fill sizes="(max-width: 900px) 50vw, 24vw" style={{ objectFit: "contain" }} />
+        </figure>
+        <figure>
+          <Image src="/assets/outdoor-wpc-packing-pallet.jpg" alt={es ? "Paneles WPC embalados y flejados sobre un palé" : "Wrapped outdoor WPC panels strapped to a pallet"} fill sizes="(max-width: 900px) 50vw, 24vw" style={{ objectFit: "contain" }} />
+        </figure>
+      </div>
+      <div className="manufacturing-videos__grid">
+        {outdoorWpcPackingVideos.map(({ stem, title }) => {
+          const media = "/assets/" + stem;
+          return (
+            <article key={stem}>
+              <h3 id={stem}>{title[locale]}</h3>
+              <video controls playsInline preload="none" poster={media + ".jpg"} aria-labelledby={stem}>
+                <source src={media + ".mp4"} type="video/mp4" />
+                <track kind="captions" src={media + "." + locale + ".vtt"} srcLang={locale} label={es ? "Español" : "English"} default />
+              </video>
+            </article>
+          );
+        })}
+      </div>
     </>
   );
 }

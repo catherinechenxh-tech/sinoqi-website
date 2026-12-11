@@ -1,3 +1,4 @@
+import { OutdoorWpcPackingMedia } from "@/components/outdoor-wpc-wall-panel-page";
 import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
@@ -42,7 +43,7 @@ export default function OutdoorWpcSpanishPage() {
             <p className="hero__action-note">Muestra gratuita. El comprador cubre el envío.</p>
           </div>
           <div className="hero__media">
-            <Image src={asset.outdoorWpcHero} alt="Panel WPC para exteriores con acabado tipo madera" fill priority sizes="(max-width: 900px) 100vw, 48vw" />
+            <Image src="/assets/outdoor-wpc-hero-workshop.jpg" alt="Taller de producción de paneles WPC para exteriores" fill priority sizes="(max-width: 900px) 100vw, 48vw" />
           </div>
         </div>
       </section>
@@ -59,15 +60,12 @@ export default function OutdoorWpcSpanishPage() {
           </div>
         </div>
       </section>
-      <section className="section section--tint">
+      <section className="section section--tint" id="packing">
         <div className="container product-overview">
           <div>
             <h2>Embalaje y preparación del pedido</h2>
             <p>Se puede evaluar embalaje en cajas de cartón o envoltura plástica. Comparta la cantidad por diseño y color, el destino y el plazo objetivo para confirmar la configuración del pedido.</p>
-            <div className="outdoor-packing-grid">
-              <figure><Image src={asset.outdoorWpcPackingOne} alt="Paneles WPC para exteriores embalados sobre un palé" fill sizes="(max-width: 900px) 50vw, 24vw" /></figure>
-              <figure><Image src={asset.outdoorWpcPackingTwo} alt="Paneles WPC para exteriores con envoltura plástica" fill sizes="(max-width: 900px) 50vw, 24vw" /></figure>
-            </div>
+            <OutdoorWpcPackingMedia locale="es" />
             <Link className="text-link" href={manufacturingHref + "#warehousing"}>Ver almacén y preparación de envíos <span aria-hidden="true">→</span></Link>
           </div>
           <aside className="spec-card">
