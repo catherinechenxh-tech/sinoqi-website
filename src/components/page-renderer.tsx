@@ -811,31 +811,46 @@ function PvcCeilingProductPage({ locale }: { locale: Locale }) {
   );
 }
 
-function IndoorWpcWoodgrainPhoto({ locale }: { locale: Locale }) {
-  const caption = locale === "es" ? "Acabado tipo madera de paneles WPC en la línea de producción" : "Wood-look indoor WPC panels on the production line";
-  return (
-    <figure className="gallery-card" style={{ height: 360, marginTop: 24 }}>
-      <Image src="/assets/indoor-wpc-woodgrain-896.jpg" alt={caption} fill sizes="(max-width: 800px) 100vw, 1100px" style={{ objectPosition: "center 68%" }} />
-      <figcaption>{caption}</figcaption>
-    </figure>
-  );
-}
+function IndoorWpcProfileMedia({ locale }: { locale: Locale }) {
+  const es = locale === "es";
+  const photos = es
+    ? ["Paneles con veta de madera en la línea", "Perfiles acanalados en producción", "Paneles acanalados en tonos claros", "Acabados blancos y con veta de madera", "Perfiles huecos cuadrados apilados"]
+    : ["Wood-look panels on the production line", "Fluted profiles in production", "Light-toned fluted panels", "White and wood-look panel finishes", "Stacked square hollow profiles"];
+  const videos = es
+    ? ["Paneles WPC junto a la línea de producción", "Línea de producción de paneles WPC"]
+    : ["WPC panels beside the production line", "WPC panel production line"];
 
-function IndoorWpcCrossSection({ locale }: { locale: Locale }) {
-  const caption = locale === "es"
-    ? "Sección transversal de paneles WPC para interiores"
-    : "Indoor WPC wall panel cross-section";
   return (
-    <figure className="gallery-card" style={{ height: 360, marginTop: 24 }}>
-      <Image
-        src="/assets/indoor-wpc-panel-cross-section.jpg"
-        alt={caption}
-        fill
-        sizes="(max-width: 800px) 100vw, 1100px"
-        style={{ objectPosition: "center 76%" }}
-      />
-      <figcaption>{caption}</figcaption>
-    </figure>
+    <>
+      <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(min(100%, 230px), 1fr))", gap: 20, marginTop: 24 }}>
+        {photos.map((caption, index) => (
+          <figure style={{ margin: 0 }} key={caption}>
+            <Image
+              src={`/assets/indoor-wpc-detail-${index + 1}.jpg`}
+              alt={caption}
+              width={900}
+              height={1200}
+              sizes="(max-width: 560px) 100vw, (max-width: 900px) 50vw, 25vw"
+              style={{ width: "100%", height: "auto" }}
+            />
+            <figcaption>{caption}</figcaption>
+          </figure>
+        ))}
+      </div>
+      <div className="manufacturing-videos__grid" style={{ marginTop: 28 }}>
+        {videos.map((title, index) => {
+          const name = `indoor-wpc-profile-video-${index + 1}`;
+          return (
+            <article key={name}>
+              <h3 id={name}>{title}</h3>
+              <video controls playsInline preload="none" poster={`/assets/${name}.jpg`} aria-labelledby={name}>
+                <source src={`/assets/${name}.mp4`} type="video/mp4" />
+              </video>
+            </article>
+          );
+        })}
+      </div>
+    </>
   );
 }
 
@@ -960,8 +975,7 @@ function WpcWallPanelPage() {
               <ul><li>Profile</li><li>Finish</li><li>Quantity</li><li>Packing</li></ul>
             </article>
           </div>
-          <IndoorWpcCrossSection locale="en" />
-          <IndoorWpcWoodgrainPhoto locale="en" />
+          <IndoorWpcProfileMedia locale="en" />
         </div>
       </section>
 
@@ -1134,12 +1148,7 @@ function ProductPage({ locale, page }: { locale: Locale; page: keyof typeof prod
               </article>
             ))}
           </div>
-          {page === "wpc-wall-panel" && (
-            <>
-              <IndoorWpcCrossSection locale={locale} />
-              <IndoorWpcWoodgrainPhoto locale={locale} />
-            </>
-          )}
+          {page === "wpc-wall-panel" && <IndoorWpcProfileMedia locale={locale} />}
         </div>
       </section>
       <section className="section">
