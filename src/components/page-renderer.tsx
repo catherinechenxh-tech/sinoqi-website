@@ -811,6 +811,16 @@ function PvcCeilingProductPage({ locale }: { locale: Locale }) {
   );
 }
 
+function IndoorWpcWoodgrainPhoto({ locale }: { locale: Locale }) {
+  const caption = locale === "es" ? "Acabado tipo madera de paneles WPC en la línea de producción" : "Wood-look indoor WPC panels on the production line";
+  return (
+    <figure className="gallery-card" style={{ height: 360, marginTop: 24 }}>
+      <Image src="/assets/indoor-wpc-woodgrain-896.jpg" alt={caption} fill sizes="(max-width: 800px) 100vw, 1100px" style={{ objectPosition: "center 68%" }} />
+      <figcaption>{caption}</figcaption>
+    </figure>
+  );
+}
+
 function IndoorWpcCrossSection({ locale }: { locale: Locale }) {
   const caption = locale === "es"
     ? "Sección transversal de paneles WPC para interiores"
@@ -951,6 +961,7 @@ function WpcWallPanelPage() {
             </article>
           </div>
           <IndoorWpcCrossSection locale="en" />
+          <IndoorWpcWoodgrainPhoto locale="en" />
         </div>
       </section>
 
@@ -1123,7 +1134,12 @@ function ProductPage({ locale, page }: { locale: Locale; page: keyof typeof prod
               </article>
             ))}
           </div>
-          {page === "wpc-wall-panel" && <IndoorWpcCrossSection locale={locale} />}
+          {page === "wpc-wall-panel" && (
+            <>
+              <IndoorWpcCrossSection locale={locale} />
+              <IndoorWpcWoodgrainPhoto locale={locale} />
+            </>
+          )}
         </div>
       </section>
       <section className="section">
@@ -1314,6 +1330,7 @@ function ManufacturingPage({ locale }: { locale: Locale }) {
     [asset.pvcProduction, es ? "Producción de paneles PVC" : "PVC panel production"],
     [asset.wpcProduction, es ? "Producción de paneles WPC" : "WPC panel production"],
     [asset.uvProduction, es ? "Preparación de láminas UV" : "UV sheet preparation"],
+    ["/assets/indoor-wpc-workshop-892.jpg", es ? "Vista general del taller de paneles WPC para interiores" : "Overview of the indoor WPC panel workshop"],
   ];
   const shippingGallery = [
     ["/assets/manufacturing-wpc-warehouse.jpg", es ? "Paneles WPC para exteriores embalados en almacén" : "Packed outdoor WPC panels in storage"],
@@ -1365,6 +1382,21 @@ function ManufacturingPage({ locale }: { locale: Locale }) {
                 <figcaption>{alt}</figcaption>
               </figure>
             ))}
+          </div>
+          <div className="manufacturing-videos__grid">
+            {["21a737", "455238"].map((clip, index) => {
+              const media = `/assets/indoor-wpc-loading-${clip}`;
+              const title = es ? `Carga de paneles WPC por cinta — video ${index + 1}` : `Indoor WPC panel conveyor loading — clip ${index + 1}`;
+              return (
+                <article key={clip}>
+                  <h3 id={`indoor-wpc-loading-${clip}`}>{title}</h3>
+                  <video controls playsInline preload="none" poster={media + ".jpg"} aria-labelledby={`indoor-wpc-loading-${clip}`}>
+                    <source src={media + ".mp4"} type="video/mp4" />
+                    <track kind="captions" src={`${media}.${locale}.vtt`} srcLang={locale} label={es ? "Español" : "English"} default />
+                  </video>
+                </article>
+              );
+            })}
           </div>
         </div>
       </section>
