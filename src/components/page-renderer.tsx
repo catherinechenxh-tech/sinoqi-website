@@ -898,8 +898,8 @@ function WpcWallPanelPage() {
         eyebrow="Indoor WPC wall panels · B2B supply from China"
         title="WPC wall panel manufacturer for importers and distributors"
         body="Source decorative indoor WPC wall panels from SINOQI. Compare catalog-listed profiles and finishes, then confirm quantity, packing and customization requirements for your market."
-        image={asset.wpc}
-        imageAlt="SINOQI indoor WPC wall panel profiles in wood-look and neutral finishes"
+        image="/assets/indoor-wpc-hero-production.jpg"
+        imageAlt="Indoor WPC wall panels beside the production line"
         chips={["Import and distribution", "Interior feature walls", "Catalog-listed profiles"]}
         secondaryHref={quoteHref}
         secondaryLabel="Request a Free Sample"
@@ -1100,7 +1100,7 @@ function ProductPage({ locale, page }: { locale: Locale; page: keyof typeof prod
       ];
   return (
     <>
-      <Hero locale={locale} eyebrow={tx(locale, c.eyebrow)} title={tx(locale, c.title)} body={tx(locale, c.intro)} image={c.image} imageAlt={tx(locale, c.imageAlt)} chips={c.uses[locale]} secondaryHref={`${localizedPath("contact", locale)}#inquiry`} secondaryLabel={tx(locale, shared.sample)} />
+      <Hero locale={locale} eyebrow={tx(locale, c.eyebrow)} title={tx(locale, c.title)} body={tx(locale, c.intro)} image={page === "wpc-wall-panel" ? "/assets/indoor-wpc-hero-production.jpg" : c.image} imageAlt={page === "wpc-wall-panel" ? "Paneles WPC para interiores junto a la línea de producción" : tx(locale, c.imageAlt)} chips={c.uses[locale]} secondaryHref={`${localizedPath("contact", locale)}#inquiry`} secondaryLabel={tx(locale, shared.sample)} />
       <section className="section">
         <div className="container product-overview">
           <div>
