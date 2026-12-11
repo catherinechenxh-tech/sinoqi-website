@@ -811,6 +811,42 @@ function PvcCeilingProductPage({ locale }: { locale: Locale }) {
   );
 }
 
+function IndoorWpcCrossSection({ locale }: { locale: Locale }) {
+  const caption = locale === "es"
+    ? "Sección transversal de paneles WPC para interiores"
+    : "Indoor WPC wall panel cross-section";
+  return (
+    <figure className="gallery-card" style={{ height: 360, marginTop: 24 }}>
+      <Image
+        src="/assets/indoor-wpc-panel-cross-section.jpg"
+        alt={caption}
+        fill
+        sizes="(max-width: 800px) 100vw, 1100px"
+        style={{ objectPosition: "center 76%" }}
+      />
+      <figcaption>{caption}</figcaption>
+    </figure>
+  );
+}
+
+function IndoorWpcPackingPhoto({ locale }: { locale: Locale }) {
+  const caption = locale === "es"
+    ? "Paneles WPC para interiores embalados y apilados"
+    : "Packaged indoor WPC panels stacked for order preparation";
+  return (
+    <figure className="gallery-card" style={{ aspectRatio: "4 / 3", marginTop: 24 }}>
+      <Image
+        src="/assets/indoor-wpc-packaged-panels.jpg"
+        alt={caption}
+        fill
+        sizes="(max-width: 800px) 100vw, 50vw"
+        style={{ objectPosition: "center 78%" }}
+      />
+      <figcaption>{caption}</figcaption>
+    </figure>
+  );
+}
+
 function WpcWallPanelPage() {
   const quoteHref = `${localizedPath("contact", "en")}#inquiry`;
   const canonicalUrl = new URL(localizedPath("wpc-wall-panel", "en"), SITE_ORIGIN).toString();
@@ -914,6 +950,7 @@ function WpcWallPanelPage() {
               <ul><li>Profile</li><li>Finish</li><li>Quantity</li><li>Packing</li></ul>
             </article>
           </div>
+          <IndoorWpcCrossSection locale="en" />
         </div>
       </section>
 
@@ -940,6 +977,7 @@ function WpcWallPanelPage() {
             <p className="eyebrow">Manufacturing and trade in one team</p>
             <h2>WPC wall panel supply coordinated from profile selection to container planning</h2>
             <p>SINOQI coordinates manufacturing and export preparation from Hangzhou. The confirmed company figures—29,220 m², 110 employees and 300 × 40HQ per month—refer to capacity across the full product portfolio, not to WPC wall panels alone.</p>
+          <IndoorWpcPackingPhoto locale="en" />
             <div className="hero__actions">
               <Link className="button button--light" href={localizedPath("manufacturing", "en")}>View Manufacturing</Link>
               <Link className="button button--outline-light" href={quoteHref}>Request a Custom Quote</Link>
@@ -1085,6 +1123,7 @@ function ProductPage({ locale, page }: { locale: Locale; page: keyof typeof prod
               </article>
             ))}
           </div>
+          {page === "wpc-wall-panel" && <IndoorWpcCrossSection locale={locale} />}
         </div>
       </section>
       <section className="section">
@@ -1106,6 +1145,7 @@ function ProductPage({ locale, page }: { locale: Locale; page: keyof typeof prod
             <p className="eyebrow">{es ? "Preparado para compradores B2B" : "Built for B2B buyers"}</p>
             <h2>{isPvc ? (es ? "Suministro de paneles de techo PVC desde China" : "China PVC ceiling panel supply for importers") : (es ? "Una cotización basada en su mercado" : "A quotation built around your market")}</h2>
             <p>{isPvc ? (es ? "Importadores, mayoristas y distribuidores pueden compartir el uso, ancho, longitud, diseño, cantidad, embalaje y destino. Revisaremos la viabilidad y prepararemos una configuración comercial clara." : "Importers, wholesalers and building-material distributors can share the use, width, length, design, quantity, packaging and destination. We will review feasibility and prepare a clear commercial configuration.") : (es ? "Comparta el uso previsto, el formato, el diseño, la cantidad y el destino. Nuestro equipo revisará la viabilidad y le devolverá una configuración comercial clara." : "Share the intended use, format, design, quantity and destination. Our team will review feasibility and return a clear commercial configuration.")}</p>
+          {page === "wpc-wall-panel" && <IndoorWpcPackingPhoto locale={locale} />}
             <div className="hero__actions">
               <Link className="button button--light" href={`${localizedPath("contact", locale)}#inquiry`}>{tx(locale, shared.quote)}</Link>
               {page === "spc-flooring" && <Link className="button button--outline-light" href={`${localizedPath("manufacturing", locale)}#spc-flooring-production-packaging`}>Ver producción y embalaje de pisos SPC</Link>}
@@ -1278,6 +1318,8 @@ function ManufacturingPage({ locale }: { locale: Locale }) {
   const shippingGallery = [
     ["/assets/manufacturing-wpc-warehouse.jpg", es ? "Paneles WPC para exteriores embalados en almacén" : "Packed outdoor WPC panels in storage"],
     ["/assets/manufacturing-pvc-warehouse.jpg", es ? "Paneles de techo PVC embalados en cajas" : "PVC ceiling panels packed in cartons"],
+    ["/assets/manufacturing-indoor-wpc-warehouse-aisle.jpg", es ? "Pasillo de almacén de paneles WPC para interiores" : "Indoor WPC panel warehouse aisle"],
+    ["/assets/manufacturing-indoor-wpc-finished-panels.jpg", es ? "Paneles WPC para interiores terminados y apilados" : "Stacked finished indoor WPC panels"],
     [asset.loading, es ? "Carga de contenedores" : "Container loading"],
   ];
   return (
