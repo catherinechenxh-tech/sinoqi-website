@@ -814,11 +814,11 @@ function PvcCeilingProductPage({ locale }: { locale: Locale }) {
 function IndoorWpcProfileMedia({ locale }: { locale: Locale }) {
   const es = locale === "es";
   const photos = es
-    ? ["Paneles con veta de madera en la línea", "Perfiles acanalados en producción", "Paneles acanalados en tonos claros", "Acabados blancos y con veta de madera", "Perfiles huecos cuadrados apilados"]
-    : ["Wood-look panels on the production line", "Fluted profiles in production", "Light-toned fluted panels", "White and wood-look panel finishes", "Stacked square hollow profiles"];
+    ? ["Paneles con veta de madera en la línea", "Perfiles acanalados en producción", "Paneles acanalados en tonos claros", "Acabados blancos y con veta de madera", "Perfiles huecos cuadrados apilados", "Perfiles huecos grises en producción", "Paneles blancos y marrones junto a la línea", "Paneles acanalados en tonos neutros"]
+    : ["Wood-look panels on the production line", "Fluted profiles in production", "Light-toned fluted panels", "White and wood-look panel finishes", "Stacked square hollow profiles", "Gray hollow profiles in production", "White and brown panels beside the production line", "Neutral-toned fluted panels"];
   const videos = es
-    ? ["Paneles WPC junto a la línea de producción", "Línea de producción de paneles WPC"]
-    : ["WPC panels beside the production line", "WPC panel production line"];
+    ? ["Paneles WPC junto a la línea de producción", "Línea de producción de paneles WPC", "Vista de la línea de paneles WPC para interiores"]
+    : ["WPC panels beside the production line", "WPC panel production line", "Indoor WPC production line view"];
 
   return (
     <>
@@ -1344,8 +1344,10 @@ function ManufacturingPage({ locale }: { locale: Locale }) {
   const shippingGallery = [
     ["/assets/manufacturing-wpc-warehouse.jpg", es ? "Paneles WPC para exteriores embalados en almacén" : "Packed outdoor WPC panels in storage"],
     ["/assets/manufacturing-pvc-warehouse.jpg", es ? "Paneles de techo PVC embalados en cajas" : "PVC ceiling panels packed in cartons"],
-    ["/assets/manufacturing-indoor-wpc-warehouse-aisle.jpg", es ? "Pasillo de almacén de paneles WPC para interiores" : "Indoor WPC panel warehouse aisle"],
+    ["/assets/manufacturing-indoor-wpc-warehouse-aisle-clean.jpg", es ? "Pasillo de almacén de paneles WPC para interiores" : "Indoor WPC panel warehouse aisle"],
     ["/assets/manufacturing-indoor-wpc-finished-panels.jpg", es ? "Paneles WPC para interiores terminados y apilados" : "Stacked finished indoor WPC panels"],
+    ["/assets/manufacturing-indoor-wpc-warehouse-cartons.jpg", es ? "Cajas de paneles WPC para interiores en el almacén" : "Cartons of indoor WPC panels in storage"],
+    ["/assets/manufacturing-indoor-wpc-warehouse-staging.jpg", es ? "Paneles WPC para interiores apilados en carros" : "Indoor WPC panels stacked on warehouse carts"],
     [asset.loading, es ? "Carga de contenedores" : "Container loading"],
   ];
   return (
