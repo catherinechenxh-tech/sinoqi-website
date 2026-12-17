@@ -8,7 +8,7 @@ import { SITE_ORIGIN } from "@/lib/site-url";
 const images = {
   designs: "/assets/wpc-wall-panel.png",
   production: "/assets/wpc-production.jpg",
-  catalog: "/assets/catalog-cover.jpg",
+  catalog: "/assets/catalog-cover-2026.jpg",
 };
 
 const designDirections = [
@@ -164,11 +164,11 @@ export function WpcWallPanelDesignsColors({ post }: { post: BlogPost }) {
           <section className="design-guide__catalog" id="catalog-sample">
             <div>
               <p className="eyebrow">Catalog to sample</p><h2>Why Physical Samples Matter Before Bulk Orders</h2>
-              <p>The bilingual SINOQI catalog is useful for identifying product families, profile references and visual directions. It starts the selection conversation; it does not replace a current product review or approved sample.</p>
+              <p>The 2026 SINOQI catalog is useful for identifying product families, profile references and visual directions. It starts the selection conversation; it does not replace a current product review or approved sample.</p>
               <div className="design-guide__catalog-lists"><div><h3>Use the catalog to</h3><ul>{["Identify a visual direction", "Share a YW reference or recognizable image", "Compare catalog-listed profiles", "Prepare a shortlist for sample review"].map((item) => <li key={item}>{item}</li>)}</ul></div><div><h3>Do not treat it as</h3><ul>{["A real-time inventory list", "A guarantee that every reference can be sampled", "Proof of an exact surface process", "A guarantee of screen-to-product color matching"].map((item) => <li key={item}>{item}</li>)}</ul></div></div>
               <div className="design-guide__inline-actions"><Link className="button button--orange" href={localizedPath("download", "en")}>Request the Catalog</Link><Link className="text-link" href={quoteHref}>Send a sample request <span aria-hidden="true">→</span></Link></div>
             </div>
-            <div className="design-guide__catalog-image"><Image src={images.catalog} alt="SINOQI bilingual PVC and WPC catalog cover" fill sizes="(max-width: 900px) 100vw, 34vw" /></div>
+            <div className="design-guide__catalog-image"><Image src={images.catalog} alt="SINOQI 2026 PVC and WPC catalog cover" fill sizes="(max-width: 900px) 100vw, 34vw" /></div>
           </section>
 
           <section className="design-guide__request" id="rfq">

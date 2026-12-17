@@ -1573,7 +1573,7 @@ const faqContent: Record<Locale, Array<[string, string]>> = {
     ["¿Puedo comprar una cantidad de prueba?", "Sí. Se aceptan programas de prueba, pedidos de contenedor y reposición continua, sujetos al MOQ y a la configuración confirmada."],
     ["¿Qué información necesitan para cotizar?", "Indique empresa, mercado, producto, cantidad, uso previsto, medidas o acabado, embalaje y fecha objetivo. Cuanto más claro sea el requisito, más útil será la primera respuesta."],
     ["¿Cómo se confirman las especificaciones finales?", "Las dimensiones, el acabado, el embalaje y demás parámetros se confirman en la cotización y, cuando corresponde, mediante una muestra aprobada."],
-    ["¿Cómo puedo recibir el catálogo?", "Complete el formulario de catálogo con su correo corporativo. Enviaremos por email el catálogo bilingüe EN+ES de PVC Ceiling, PVC Panel y WPC Panel."],
+    ["¿Cómo puedo recibir el catálogo?", "Complete el formulario de catálogo con su correo corporativo. Enviaremos por email el catálogo SINOQI DECOR 2026."],
   ],
   en: [
     ["Is the sample free?", "Yes. For buyers with a genuine project, the sample is free and the buyer covers the courier cost."],
@@ -1585,7 +1585,7 @@ const faqContent: Record<Locale, Array<[string, string]>> = {
     ["Can I start with a trial quantity?", "Yes. Trial programs, container orders and ongoing replenishment are accepted, subject to the confirmed MOQ and configuration."],
     ["What information do you need to quote?", "Include your company, market, product, quantity, intended use, size or finish, packing and target date. A clearer requirement enables a more useful first response."],
     ["How are final specifications confirmed?", "Dimensions, finish, packing and other parameters are confirmed in the quotation and, where applicable, through an approved sample."],
-    ["How can I receive the catalog?", "Complete the catalog form with your business email. We will email the bilingual EN+ES PVC Ceiling, PVC Panel and WPC Panel catalog."],
+    ["How can I receive the catalog?", "Complete the catalog form with your business email. We will email the SINOQI DECOR 2026 catalog."],
   ],
 };
 
@@ -1607,25 +1607,25 @@ function DownloadPage({ locale }: { locale: Locale }) {
       <section className="page-hero">
         <div className="container page-hero__inner">
           <p className="eyebrow">{es ? "Catálogo de producto" : "Product catalog"}</p>
-          <h1>{es ? "Reciba el catálogo PVC y WPC de SINOQI DECOR" : "Receive the SINOQI DECOR PVC and WPC catalog"}</h1>
-          <p>{es ? "Complete sus datos y enviaremos por email el catálogo bilingüe EN+ES confirmado para publicación." : "Complete your details and we will email the bilingual EN+ES catalog confirmed for public distribution."}</p>
+          <h1>{es ? "Reciba el catálogo SINOQI DECOR 2026" : "Receive the SINOQI DECOR 2026 catalog"}</h1>
+          <p>{es ? "Complete sus datos y enviaremos por email el catálogo SINOQI DECOR 2026." : "Complete your details and we will email the SINOQI DECOR 2026 catalog."}</p>
         </div>
       </section>
       <section className="section">
         <div className="container catalog-layout">
           <div className="catalog-preview">
             <div className="catalog-preview__image">
-              <Image src={asset.catalogCover} alt={es ? "Portada del catálogo PVC y WPC de SINOQI DECOR" : "SINOQI DECOR PVC and WPC catalog cover"} fill priority sizes="(max-width: 800px) 100vw, 42vw" />
+              <Image src={asset.catalogCover} alt={es ? "Portada del catálogo SINOQI DECOR 2026" : "SINOQI DECOR 2026 catalog cover"} fill priority sizes="(max-width: 800px) 100vw, 42vw" />
             </div>
             <div className="catalog-preview__copy">
-              <p className="eyebrow">PDF · EN + ES</p>
-              <h2>PVC Ceiling, PVC Panel &amp; WPC Panel</h2>
+              <p className="eyebrow">PDF · 12.6 MB</p>
+              <h2>SINOQI DECOR 2026</h2>
               <p>{es ? "El catálogo contiene familias de producto, acabados y referencias visuales para preparar su consulta. Todos los parámetros finales deben confirmarse en la cotización." : "The catalog contains product families, finishes and visual references to prepare your inquiry. All final parameters must be confirmed in the quotation."}</p>
               <ul className="check-list">
                 <li>PVC Ceiling</li>
                 <li>PVC Panel</li>
                 <li>WPC Panel</li>
-                <li>{es ? "Contenido bilingüe inglés y español" : "Bilingual English and Spanish content"}</li>
+                <li>{es ? "70 páginas" : "70 pages"}</li>
               </ul>
               <div className="application-product-links" aria-label={es ? "Productos relacionados con el catálogo" : "Products covered by the catalog"}>
                 <Link href={localizedPath("pvc-ceiling-panel", locale)}>{es ? "Ver panel de techo PVC" : "View PVC Ceiling Panel"}<span aria-hidden="true">→</span></Link>

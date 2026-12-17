@@ -56,7 +56,7 @@ const content = {
       ["Confirm through a sample", "Free samples are available for qualified B2B inquiries. Courier costs are paid by the buyer. Final specifications and commercial terms remain subject to the approved quotation and order configuration."],
     ],
     catalogTitle: "Catalog References and Current Availability",
-    catalogIntro: "The SINOQI bilingual catalog contains product families, design images and visual references that can help buyers prepare an initial selection.",
+    catalogIntro: "The SINOQI 2026 catalog contains product families, design images and visual references that can help buyers prepare an initial selection.",
     catalogUseTitle: "Use the catalog to",
     catalogUse: ["Identify a visual direction", "Share a recognizable image or reference", "Prepare a shortlist for sample review", "Start a discussion about finish and product configuration"],
     catalogNotTitle: "Do not treat the catalog as",
@@ -117,7 +117,7 @@ const content = {
       ["Confirme mediante una muestra", "Hay muestras gratuitas disponibles para consultas B2B calificadas. El costo de mensajería corre por cuenta del comprador. Las especificaciones y condiciones comerciales finales dependen de la cotización y de la configuración aprobada."],
     ],
     catalogTitle: "Referencias del catálogo y disponibilidad actual",
-    catalogIntro: "El catálogo bilingüe de SINOQI contiene familias de productos, imágenes de diseños y referencias visuales que ayudan al comprador a preparar una selección inicial.",
+    catalogIntro: "El catálogo 2026 de SINOQI contiene familias de productos, imágenes de diseños y referencias visuales que ayudan al comprador a preparar una selección inicial.",
     catalogUseTitle: "Utilice el catálogo para",
     catalogUse: ["Identificar una línea visual", "Compartir una imagen o referencia reconocible", "Preparar una selección corta para revisar muestras", "Iniciar una consulta sobre acabado y configuración"],
     catalogNotTitle: "No interprete el catálogo como",
@@ -273,7 +273,7 @@ export function PvcCeilingDesignsFinishes({ locale, post }: { locale: Locale; po
               <div className="article-note"><strong>{es ? "Límite de la selección" : "Selection boundary"}</strong><p>{copy.selectionNotice}</p></div>
               <Link className="button button--outline" href={localizedPath("download", locale)}>{copy.catalogCta}</Link>
             </div>
-            <div className="design-guide__catalog-image"><Image src="/assets/catalog-cover.jpg" alt={es ? "Portada del catálogo bilingüe de paneles PVC y WPC de SINOQI" : "Cover of the SINOQI bilingual PVC and WPC panel catalog"} fill sizes="(max-width: 900px) 100vw, 34vw" /></div>
+            <div className="design-guide__catalog-image"><Image src="/assets/catalog-cover-2026.jpg" alt={es ? "Portada del catálogo 2026 de paneles PVC y WPC de SINOQI" : "Cover of the SINOQI 2026 PVC and WPC panel catalog"} fill sizes="(max-width: 900px) 100vw, 34vw" /></div>
           </section>
 
           <section id="sample-request" className="design-guide__request">

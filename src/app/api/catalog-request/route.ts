@@ -16,7 +16,7 @@ type CatalogRequest = {
 const clean = (value: unknown, max = 240) =>
   typeof value === "string" ? value.trim().slice(0, max) : "";
 
-const catalogFilename = "SINOQI-PVC-WPC-Catalog-EN-ES.pdf";
+const catalogFilename = "SINOQI-DECOR-Catalog-2026.pdf";
 
 export async function POST(request: Request) {
   let body: CatalogRequest;
@@ -60,7 +60,7 @@ export async function POST(request: Request) {
     ? [
         `Hola ${lead.name},`,
         "",
-        "Gracias por solicitar el catálogo de SINOQI. Encontrará adjunto nuestro catálogo bilingüe EN+ES de paneles de techo PVC, paneles PVC y paneles WPC.",
+        "Gracias por solicitar el catálogo de SINOQI. Encontrará adjunto nuestro catálogo SINOQI DECOR 2026.",
         "",
         "Si desea una cotización, responda a este correo con el producto, medidas, acabado, cantidad y mercado.",
         "",
@@ -72,7 +72,7 @@ export async function POST(request: Request) {
     : [
         `Hello ${lead.name},`,
         "",
-        "Thank you for requesting the SINOQI catalog. Attached is our bilingual EN+ES catalog for PVC ceiling panels, PVC panels and WPC panels.",
+        "Thank you for requesting the SINOQI catalog. Attached is our 2026 catalog.",
         "",
         "To request a quotation, reply with the product, size, finish, quantity and market.",
         "",
@@ -90,7 +90,7 @@ export async function POST(request: Request) {
       to: [lead.email],
       bcc: [company.email],
       reply_to: company.email,
-      subject: spanish ? "Catálogo SINOQI PVC y WPC (EN+ES)" : "SINOQI PVC & WPC Catalog (EN+ES)",
+      subject: spanish ? "Catálogo SINOQI DECOR 2026" : "SINOQI DECOR Catalog 2026",
       text,
       attachments: [{ content: attachment, filename: catalogFilename }],
     }),

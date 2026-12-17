@@ -60,7 +60,7 @@ export const asset = {
   loading: "/assets/container-loading.jpg",
   samplePvc: "/assets/sample-pvc.jpg",
   sampleUv: "/assets/sample-uv.jpg",
-  catalogCover: "/assets/catalog-cover.jpg",
+  catalogCover: "/assets/catalog-cover-2026.jpg",
   outdoorWpcHero: "/assets/outdoor-wpc-wall-panel-hero.jpg",
   outdoorWpcProfile: "/assets/outdoor-wpc-wall-panel-profile.jpg",
   outdoorWpcSurfaceOne: "/assets/outdoor-wpc-surface-brushed-1.jpg",
@@ -222,8 +222,8 @@ export const meta: Record<Locale, Record<PageKey, { title: string; description: 
       description: "Respuestas sobre muestras, MOQ, plazo, personalización, embalaje y proceso de cotización.",
     },
     download: {
-      title: "Catálogo PVC y WPC | SINOQI DECOR",
-      description: "Solicite por correo el catálogo bilingüe EN+ES de paneles de techo PVC, paneles PVC y paneles WPC de SINOQI DECOR.",
+      title: "Catálogo 2026 | SINOQI DECOR",
+      description: "Solicite por correo el catálogo SINOQI DECOR 2026.",
     },
     blog: {
       title: "Blog de compra de materiales decorativos | SINOQI DECOR",
@@ -276,8 +276,8 @@ export const meta: Record<Locale, Record<PageKey, { title: string; description: 
       description: "Answers about samples, MOQ, lead time, customization, packing and the quotation process.",
     },
     download: {
-      title: "PVC and WPC Catalog | SINOQI DECOR",
-      description: "Request the SINOQI DECOR bilingual EN+ES catalog for PVC ceiling panels, PVC panels and WPC panels by email.",
+      title: "Product Catalog 2026 | SINOQI DECOR",
+      description: "Request the SINOQI DECOR 2026 catalog by email.",
     },
     blog: {
       title: "Decorative Materials Sourcing Blog | SINOQI DECOR",
