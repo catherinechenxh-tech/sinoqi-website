@@ -18,10 +18,9 @@ export function RootDocument({ locale, children }: { locale: Locale; children: R
     telephone: company.phone,
     address: {
       "@type": "PostalAddress",
-      streetAddress: "No. 169 Dongqiao Road, Fuyang District",
-      addressLocality: "Hangzhou",
+      streetAddress: "No. 222 Haifeng Road, Jianshan New Area, Huangwan Town",
+      addressLocality: "Haining City, Jiaxing City",
       addressRegion: "Zhejiang",
-      postalCode: "311418",
       addressCountry: "CN",
     },
     sameAs: [

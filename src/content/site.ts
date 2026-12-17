@@ -71,11 +71,12 @@ export const asset = {
 
 export const company = {
   legalName: "Hangzhou Sinoqi Industry and Trade Co.,LTD",
-  brand: "SINOQI",
+  brand: "SINOQI DECOR",
   email: "catherinechen@siqiglobal.com",
   phone: "+86 18458225568",
   phoneHref: "+8618458225568",
   whatsappHref: "https://wa.me/8618458225568",
+  factoryAddress: "No. 222 Haifeng Road, Jianshan New Area, Huangwan Town, Haining City, Jiaxing City, Zhejiang, China",
   address:
     "No. 169 Dongqiao Road, Fuyang District, Hangzhou, Zhejiang, China",
   workingHours: {
@@ -181,109 +182,109 @@ export const navigation: Record<Locale, Array<{ key: NavigationKey; label: strin
 export const meta: Record<Locale, Record<PageKey, { title: string; description: string }>> = {
   es: {
     home: {
-      title: "SINOQI | Materiales decorativos para distribuidores",
-      description: "Paneles de techo PVC, paneles WPC, láminas de mármol UV y pisos SPC con fabricación y comercio integrados en Hangzhou, China.",
+      title: "SINOQI DECOR | Materiales decorativos para distribuidores",
+      description: "Paneles de techo PVC, paneles WPC, láminas de mármol UV y pisos SPC con fabricación en Haining, Jiaxing, y oficina en Haining, Jiaxing.",
     },
     products: {
-      title: "Productos de materiales decorativos B2B | SINOQI",
-      description: "Explore las cuatro líneas principales de SINOQI: paneles de techo PVC, paneles de pared WPC, láminas de mármol UV y pisos SPC.",
+      title: "Productos de materiales decorativos B2B | SINOQI DECOR",
+      description: "Explore las cuatro líneas principales de SINOQI DECOR: paneles de techo PVC, paneles de pared WPC, láminas de mármol UV y pisos SPC.",
     },
     "pvc-ceiling-panel": {
-      title: "Paneles de PVC para Cielo Raso y Techo | SINOQI",
+      title: "Paneles de PVC para Cielo Raso y Techo | SINOQI DECOR",
       description: "Paneles de techo PVC de 20, 25 y 30 cm para importadores y distribuidores, con acabados impresos, laminados, muestras y revisión OEM.",
     },
     "wpc-wall-panel": {
-      title: "Fabricante de paneles de pared WPC | SINOQI",
+      title: "Fabricante de paneles de pared WPC | SINOQI DECOR",
       description: "Paneles de pared WPC decorativos para distribución y proyectos interiores, con opciones evaluadas según cada solicitud.",
     },
     "uv-marble-sheet": {
-      title: "Proveedor de láminas de mármol UV | SINOQI",
+      title: "Proveedor de láminas de mármol UV | SINOQI DECOR",
       description: "Láminas decorativas efecto mármol UV para paredes y renovación interior, disponibles para programas de distribución.",
     },
     "spc-flooring": {
-      title: "Proveedor de pisos SPC | SINOQI",
+      title: "Proveedor de pisos SPC | SINOQI DECOR",
       description: "Colecciones de pisos SPC para distribuidores con formatos seleccionados del catálogo y soporte de cotización.",
     },
     manufacturing: {
-      title: "Fabricación de materiales decorativos en China | SINOQI",
-      description: "Conozca la fabricación, almacén, líneas de producción y capacidad de carga de SINOQI en Hangzhou.",
+      title: "Fabricación de materiales decorativos en China | SINOQI DECOR",
+      description: "Conozca la fabricación, almacén, líneas de producción y capacidad de carga de SINOQI DECOR en Hangzhou.",
     },
     applications: {
-      title: "Aplicaciones de paneles y pisos decorativos | SINOQI",
+      title: "Aplicaciones de paneles y pisos decorativos | SINOQI DECOR",
       description: "Explore aplicaciones orientativas para techos PVC, paredes WPC, láminas UV y pisos SPC.",
     },
     about: {
-      title: "Sobre SINOQI | Industria y comercio desde 1990",
+      title: "Sobre SINOQI DECOR | Industria y comercio desde 1990",
       description: "Hangzhou Sinoqi Industry and Trade Co.,LTD integra fabricación y comercio de materiales decorativos desde 1990.",
     },
     faq: {
-      title: "Preguntas frecuentes para compradores B2B | SINOQI",
+      title: "Preguntas frecuentes para compradores B2B | SINOQI DECOR",
       description: "Respuestas sobre muestras, MOQ, plazo, personalización, embalaje y proceso de cotización.",
     },
     download: {
-      title: "Catálogo PVC y WPC | SINOQI",
-      description: "Solicite por correo el catálogo bilingüe EN+ES de paneles de techo PVC, paneles PVC y paneles WPC de SINOQI.",
+      title: "Catálogo PVC y WPC | SINOQI DECOR",
+      description: "Solicite por correo el catálogo bilingüe EN+ES de paneles de techo PVC, paneles PVC y paneles WPC de SINOQI DECOR.",
     },
     blog: {
-      title: "Blog de compra de materiales decorativos | SINOQI",
+      title: "Blog de compra de materiales decorativos | SINOQI DECOR",
       description: "Guías verificadas para compradores B2B de paneles de techo PVC, paneles WPC, láminas UV y pisos SPC.",
     },
     contact: {
-      title: "Solicite una cotización | SINOQI",
+      title: "Solicite una cotización | SINOQI DECOR",
       description: "Comparta su producto, cantidad, mercado y necesidades de personalización. Respondemos en un día laborable.",
     },
   },
   en: {
     home: {
-      title: "SINOQI | Decorative Materials for Distributors",
-      description: "PVC ceiling panels, WPC wall panels, UV marble sheets and SPC flooring from an integrated manufacturing and trading company in Hangzhou, China.",
+      title: "SINOQI DECOR | Decorative Materials for Distributors",
+      description: "PVC ceiling panels, WPC wall panels, UV marble sheets and SPC flooring manufactured in Haining, Jiaxing, with an office in Hangzhou.",
     },
     products: {
-      title: "B2B Decorative Material Products | SINOQI",
-      description: "Explore four core SINOQI product lines: PVC ceiling panels, WPC wall panels, UV marble sheets and SPC flooring.",
+      title: "B2B Decorative Material Products | SINOQI DECOR",
+      description: "Explore four core SINOQI DECOR product lines: PVC ceiling panels, WPC wall panels, UV marble sheets and SPC flooring.",
     },
     "pvc-ceiling-panel": {
-      title: "PVC Ceiling Panels Manufacturer & Supplier | SINOQI",
+      title: "PVC Ceiling Panels Manufacturer & Supplier | SINOQI DECOR",
       description: "Source 20 cm, 25 cm and 30 cm PVC ceiling panels in printed, hot-stamped and laminated finishes. Request samples, OEM review and a custom quotation.",
     },
     "wpc-wall-panel": {
-      title: "WPC Wall Panel Manufacturer in China | SINOQI",
-      description: "Source indoor WPC wall panels from SINOQI for import and distribution, with catalog-listed profiles, 100-piece MOQ per design and color, and sample support.",
+      title: "WPC Wall Panel Manufacturer in China | SINOQI DECOR",
+      description: "Source indoor WPC wall panels from SINOQI DECOR for import and distribution, with catalog-listed profiles, 100-piece MOQ per design and color, and sample support.",
     },
     "uv-marble-sheet": {
-      title: "UV Marble Sheet for B2B Sourcing | SINOQI",
-      description: "Source UV marble sheet for interior decorative wall and renovation programs. Review MOQ, samples, lead time, packing and quotation requirements with SINOQI.",
+      title: "UV Marble Sheet for B2B Sourcing | SINOQI DECOR",
+      description: "Source UV marble sheet for interior decorative wall and renovation programs. Review MOQ, samples, lead time, packing and quotation requirements with SINOQI DECOR.",
     },
     "spc-flooring": {
-      title: "SPC Flooring for Wholesale & Distribution | SINOQI",
+      title: "SPC Flooring for Wholesale & Distribution | SINOQI DECOR",
       description: "Source SPC flooring for distribution and wholesale programs. Review catalog-listed formats, MOQ, samples, packing and OEM options, then request a quote.",
     },
     manufacturing: {
-      title: "China Decorative Materials Manufacturing | SINOQI",
-      description: "Explore SINOQI manufacturing, warehouse, production lines and loading capability in Hangzhou.",
+      title: "China Decorative Materials Manufacturing | SINOQI DECOR",
+      description: "Explore SINOQI DECOR manufacturing, warehouse, production lines and loading capability in Haining, Jiaxing.",
     },
     applications: {
-      title: "Decorative Panel and Flooring Applications | SINOQI",
+      title: "Decorative Panel and Flooring Applications | SINOQI DECOR",
       description: "Explore indicative applications for PVC ceilings, WPC walls, UV sheets and SPC flooring.",
     },
     about: {
-      title: "About SINOQI | Manufacturing and Trade Since 1990",
+      title: "About SINOQI DECOR | Manufacturing and Trade Since 1990",
       description: "Hangzhou Sinoqi Industry and Trade Co.,LTD has combined manufacturing and trade in decorative materials since 1990.",
     },
     faq: {
-      title: "B2B Buyer FAQ | SINOQI",
+      title: "B2B Buyer FAQ | SINOQI DECOR",
       description: "Answers about samples, MOQ, lead time, customization, packing and the quotation process.",
     },
     download: {
-      title: "PVC and WPC Catalog | SINOQI",
-      description: "Request the SINOQI bilingual EN+ES catalog for PVC ceiling panels, PVC panels and WPC panels by email.",
+      title: "PVC and WPC Catalog | SINOQI DECOR",
+      description: "Request the SINOQI DECOR bilingual EN+ES catalog for PVC ceiling panels, PVC panels and WPC panels by email.",
     },
     blog: {
-      title: "Decorative Materials Sourcing Blog | SINOQI",
+      title: "Decorative Materials Sourcing Blog | SINOQI DECOR",
       description: "Verified guides for B2B buyers sourcing PVC ceiling panels, WPC panels, UV sheets and SPC flooring.",
     },
     contact: {
-      title: "Request a Custom Quote | SINOQI",
+      title: "Request a Custom Quote | SINOQI DECOR",
       description: "Tell us your product, quantity, market and customization needs. We reply within one business day.",
     },
   },

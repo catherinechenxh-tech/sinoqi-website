@@ -298,7 +298,7 @@ export function SiteShell({ locale, children }: { locale: Locale; children: Reac
         <div className="container nav-wrap">
           <Link className="brand" href={localizedPath("home", locale)} aria-label={`${company.brand} home`}>
             <Image src={asset.logo} alt="S·Q logo" width={56} height={56} priority />
-            <span><strong>SINOQI</strong></span>
+            <span><strong>SINOQI DECOR</strong></span>
           </Link>
           <nav className="desktop-nav" aria-label={locale === "es" ? "Navegación principal" : "Main navigation"}>
             {navigation[locale].map((item) =>
@@ -502,7 +502,7 @@ export function SiteShell({ locale, children }: { locale: Locale; children: Reac
           <div className="footer-brand">
             <Link className="brand brand--footer" href={localizedPath("home", locale)}>
               <Image src={asset.logo} alt="S·Q logo" width={52} height={52} />
-              <span><strong>SINOQI</strong></span>
+              <span><strong>SINOQI DECOR</strong></span>
             </Link>
             <p>{t.footer}</p>
             <p className="footer-brand__meta">{t.companyType}</p>
@@ -530,7 +530,8 @@ export function SiteShell({ locale, children }: { locale: Locale; children: Reac
             <h2>{t.contact}</h2>
             <a href={`mailto:${company.email}`}>{company.email}</a>
             <a href={`tel:${company.phoneHref}`}>{company.phone}</a>
-            <p>{company.address}</p>
+            <p>{locale === "es" ? "Fábrica" : "Factory"}: {company.factoryAddress}</p>
+            <p>{locale === "es" ? "Oficina" : "Office"}: {company.address}</p>
             <p className="footer-social__label">{t.social}</p>
             <div className="footer-social">
               <a href={company.linkedin} rel="noreferrer" target="_blank">LinkedIn</a>

@@ -180,7 +180,7 @@ function CtaBand({ locale, title, body }: { locale: Locale; title?: string; body
     <section className="cta-band">
       <div className="container cta-band__inner">
         <div>
-          <p className="eyebrow">SINOQI</p>
+          <p className="eyebrow">SINOQI DECOR</p>
           <h2>{title ?? (locale === "es" ? "Conversemos sobre su próxima colección" : "Let’s discuss your next collection")}</h2>
           <p>{body ?? (locale === "es" ? "Comparta sus medidas, acabados y volumen. Le responderemos en un día laborable." : "Share your sizes, finishes and volume. We will reply within one business day.")}</p>
         </div>
@@ -238,11 +238,11 @@ function HomePage({ locale }: { locale: Locale }) {
     <>
       <Hero
         locale={locale}
-        eyebrow={`SINOQI · ${tx(locale, shared.eyebrow)}`}
+        eyebrow={`SINOQI DECOR · ${tx(locale, shared.eyebrow)}`}
         title={es ? "Materiales decorativos para distribuidores que compran con confianza" : "Decorative materials built for confident distribution"}
-        body={es ? "Paneles de techo PVC, paneles de pared WPC, láminas de mármol UV y pisos SPC con fabricación, personalización y soporte comercial desde Hangzhou." : "PVC ceiling panels, WPC wall panels, UV marble sheets and SPC flooring with manufacturing, customization and commercial support from Hangzhou."}
+        body={es ? "Paneles de techo PVC, paneles de pared WPC, láminas de mármol UV y pisos SPC con fabricación en Haining, Jiaxing, y oficina comercial en Hangzhou." : "PVC ceiling panels, WPC wall panels, UV marble sheets and SPC flooring with manufacturing in Haining, Jiaxing, and a sales office in Hangzhou."}
         image={asset.factory}
-        imageAlt={es ? "Vista general del taller de producción de paneles de techo PVC de SINOQI" : "Overview of the SINOQI PVC ceiling panel production workshop"}
+        imageAlt={es ? "Vista general del taller de producción de paneles de techo PVC de SINOQI DECOR" : "Overview of the SINOQI DECOR PVC ceiling panel production workshop"}
         video={asset.factoryOverviewVideo}
         chips={es ? ["Distribución", "Importación", "Proyectos"] : ["Distribution", "Import", "Projects"]}
         secondaryHref={localizedPath("manufacturing", locale)}
@@ -271,7 +271,7 @@ function HomePage({ locale }: { locale: Locale }) {
         <div className="container">
           <SectionTitle
             eyebrow={es ? "Ventajas principales" : "Core advantages"}
-            title={es ? "Por qué los compradores B2B trabajan con SINOQI" : "Why B2B buyers work with SINOQI"}
+            title={es ? "Por qué los compradores B2B trabajan con SINOQI DECOR" : "Why B2B buyers work with SINOQI DECOR"}
             body={es ? "Apoyamos a importadores, distribuidores, mayoristas, cadenas y compradores de proyectos, con exportaciones a América Latina, Sudeste Asiático, Estados Unidos, Oriente Medio e India." : "We support importers, distributors, wholesalers, chains and project buyers, with exports to Latin America, Southeast Asia, the United States, the Middle East and India."}
           />
           <div className="value-grid value-grid--dark">{buyers.map(([title, body]) => <article key={title}><span className="value-dot" /><h3>{title}</h3><p>{body}</p></article>)}</div>
@@ -285,9 +285,9 @@ function HomePage({ locale }: { locale: Locale }) {
           <div>
             <p className="eyebrow">{es ? "Capacidad de la empresa" : "Company strength"}</p>
             <h2>{es ? "De la fábrica al contenedor, con un solo equipo" : "From factory to container, coordinated by one team"}</h2>
-            <p>{es ? "SINOQI integra fabricación y comercio. Evaluamos configuraciones por cliente, coordinamos embalaje y trabajamos con programas desde prueba de mercado hasta reposición continua." : "SINOQI combines manufacturing and trade. We evaluate configurations by customer, coordinate packing and support programs from market testing to ongoing replenishment."}</p>
+            <p>{es ? "SINOQI DECOR integra fabricación y comercio. Evaluamos configuraciones por cliente, coordinamos embalaje y trabajamos con programas desde prueba de mercado hasta reposición continua." : "SINOQI DECOR combines manufacturing and trade. We evaluate configurations by customer, coordinate packing and support programs from market testing to ongoing replenishment."}</p>
             <ul className="check-list">
-              <li>{es ? "Instalaciones propias de 29.220 m² y 110 empleados" : "29,220 m² of SINOQI-owned facilities and 110 employees"}</li>
+              <li>{es ? "Instalaciones propias de 29.220 m² y 110 empleados" : "29,220 m² of SINOQI DECOR-owned facilities and 110 employees"}</li>
               <li>{es ? "Capacidad pública de 300 × 40HQ/mes en toda la cartera" : "Public capacity of 300 × 40HQ/month across the portfolio"}</li>
               <li>{es ? "Embalaje en caja de cartón o plástico retráctil" : "Carton or shrink-wrap packing"}</li>
               <li>{es ? "Muestras gratuitas; mensajería a cargo del comprador" : "Free samples; courier paid by the buyer"}</li>
@@ -320,12 +320,12 @@ function HomePage({ locale }: { locale: Locale }) {
             <SectionTitle eyebrow="FAQ" title={es ? "Respuestas antes de solicitar precio" : "Answers before you request pricing"} />
             <div className="faq-list">{faqContent[locale].slice(0, 4).map(([question, answer], i) => <details key={question} open={i === 0}><summary>{question}<span aria-hidden="true">+</span></summary><p>{answer}</p></details>)}</div>
           </div>
-          <aside className="contact-aside"><p className="eyebrow">SINOQI</p><h2>{es ? "¿Necesita una respuesta específica?" : "Need a specific answer?"}</h2><p>{es ? "Comparta producto, cantidad, mercado y requisitos de personalización." : "Share the product, quantity, market and customization requirements."}</p><Link className="button button--orange" href={localizedPath("faq", locale)}>{es ? "Ver todas las preguntas" : "View all questions"}</Link><a href={`mailto:${company.email}`}>{company.email}</a></aside>
+          <aside className="contact-aside"><p className="eyebrow">SINOQI DECOR</p><h2>{es ? "¿Necesita una respuesta específica?" : "Need a specific answer?"}</h2><p>{es ? "Comparta producto, cantidad, mercado y requisitos de personalización." : "Share the product, quantity, market and customization requirements."}</p><Link className="button button--orange" href={localizedPath("faq", locale)}>{es ? "Ver todas las preguntas" : "View all questions"}</Link><a href={`mailto:${company.email}`}>{company.email}</a></aside>
         </div>
       </section>
       <section className="section" id="inquiry">
         <div className="container contact-layout">
-          <div className="contact-panel"><p className="eyebrow">SINOQI</p><h2>{es ? "Prepare su próxima consulta" : "Prepare your next inquiry"}</h2><p>{es ? "Responderemos en un día laborable." : "We will reply within one business day."}</p><div className="contact-list"><a href={`mailto:${company.email}`}><span>Email</span><strong>{company.email}</strong></a><a href={`tel:${company.phoneHref}`}><span>{es ? "Teléfono / WhatsApp" : "Phone / WhatsApp"}</span><strong>{company.phone}</strong></a></div><div className="sample-note"><strong>{es ? "Política de muestras" : "Sample policy"}</strong><p>{es ? "Muestra gratuita; mensajería a cargo del comprador." : "Free sample; courier paid by the buyer."}</p></div><div className="hero__actions"><Link className="button button--light" href={localizedPath("download", locale)}>{es ? "Descargar catálogo" : "Download Catalog"}</Link></div></div>
+          <div className="contact-panel"><p className="eyebrow">SINOQI DECOR</p><h2>{es ? "Prepare su próxima consulta" : "Prepare your next inquiry"}</h2><p>{es ? "Responderemos en un día laborable." : "We will reply within one business day."}</p><div className="contact-list"><a href={`mailto:${company.email}`}><span>Email</span><strong>{company.email}</strong></a><a href={`tel:${company.phoneHref}`}><span>{es ? "Teléfono / WhatsApp" : "Phone / WhatsApp"}</span><strong>{company.phone}</strong></a></div><div className="sample-note"><strong>{es ? "Política de muestras" : "Sample policy"}</strong><p>{es ? "Muestra gratuita; mensajería a cargo del comprador." : "Free sample; courier paid by the buyer."}</p></div><div className="hero__actions"><Link className="button button--light" href={localizedPath("download", locale)}>{es ? "Descargar catálogo" : "Download Catalog"}</Link></div></div>
           <div><SectionTitle eyebrow={es ? "Formulario B2B" : "B2B inquiry form"} title={es ? "Cuéntenos qué necesita" : "Tell us what you need"} body={es ? "El producto, la cantidad y el mercado nos ayudan a preparar una respuesta útil." : "Product, quantity and market help us prepare a useful response."} /><InquiryForm locale={locale} /></div>
         </div>
       </section>
@@ -370,7 +370,7 @@ function ProductsPage({ locale }: { locale: Locale }) {
         title={es ? "Productos decorativos para distribución y proyectos" : "Decorative products for distribution and project sourcing"}
         body={es ? "Explore paneles de techo PVC, paneles de pared WPC, láminas de mármol UV y pisos SPC. Cada categoría reúne únicamente opciones respaldadas por los materiales disponibles." : "Explore PVC ceiling panels, WPC wall panels, UV marble sheets and SPC flooring. Each category presents only options supported by the available materials."}
         image={asset.samplePvc}
-        imageAlt={es ? "Muestras de paneles PVC y WPC de SINOQI" : "SINOQI PVC and WPC panel samples"}
+        imageAlt={es ? "Muestras de paneles PVC y WPC de SINOQI DECOR" : "SINOQI DECOR PVC and WPC panel samples"}
         chips={es ? ["Techos", "Paredes", "Superficies", "Pisos"] : ["Ceilings", "Walls", "Surfaces", "Flooring"]}
         secondaryHref={localizedPath("download", locale)}
         secondaryLabel={es ? "Solicitar catálogo" : "Request the catalog"}
@@ -441,13 +441,13 @@ type ProductConfig = {
 const productConfig: Record<Extract<PageKey, "pvc-ceiling-panel" | "wpc-wall-panel" | "uv-marble-sheet" | "spc-flooring">, ProductConfig> = {
   "pvc-ceiling-panel": {
     image: asset.pvc,
-    imageAlt: { es: "Paneles de techo PVC en producción en la fábrica SINOQI", en: "PVC ceiling panels in SINOQI factory production" },
+    imageAlt: { es: "Paneles de techo PVC en producción en la fábrica SINOQI DECOR", en: "PVC ceiling panels in SINOQI DECOR factory production" },
     production: asset.pvcProduction,
     productionAlt: { es: "Línea de producción de un fabricante de paneles de techo PVC en China", en: "China PVC ceiling panel manufacturer production line" },
     title: { es: "Paneles de techo PVC para importadores y distribuidores", en: "PVC ceiling panels for importers and distributors" },
     eyebrow: { es: "Fabricante y proveedor de paneles de techo PVC", en: "China PVC ceiling panel manufacturer and supplier" },
     intro: { es: "Abastecimiento B2B de paneles PVC para techo con anchos habituales de 25 y 30 cm, MOQ claro y opciones de diseño, acabado y embalaje evaluadas para cada mercado.", en: "Source PVC panels for ceiling programs from an integrated China manufacturer and supplier, with 25 cm and 30 cm regular widths, a clear MOQ and order-specific finish and packing review." },
-    overview: { es: "SINOQI suministra paneles de techo PVC para programas mayoristas y pedidos de importadores y distribuidores de materiales de construcción. Cada cotización confirma el color, el acabado, la longitud requerida, el embalaje y la configuración del pedido sin atribuir prestaciones no documentadas.", en: "SINOQI supplies PVC ceiling panels for wholesale programs and orders from importers and building-material distributors. Each quotation confirms color, finish, required length, packing and order configuration without adding unsupported performance claims." },
+    overview: { es: "SINOQI DECOR suministra paneles de techo PVC para programas mayoristas y pedidos de importadores y distribuidores de materiales de construcción. Cada cotización confirma el color, el acabado, la longitud requerida, el embalaje y la configuración del pedido sin atribuir prestaciones no documentadas.", en: "SINOQI DECOR supplies PVC ceiling panels for wholesale programs and orders from importers and building-material distributors. Each quotation confirms color, finish, required length, packing and order configuration without adding unsupported performance claims." },
     specs: {
       es: [["Anchos habituales", "25 cm y 30 cm"], ["MOQ mayorista", "100 piezas por modelo y color"], ["Plazo habitual", "30 días desde la recepción del depósito"], ["Embalaje", "Caja de cartón o plástico retráctil"], ["OEM / marca privada", "Diseño, acabado y embalaje evaluados según la solicitud"], ["Carga de contenedor", "Planificada según mezcla de producto, embalaje y cantidad aprobados"]],
       en: [["Regular widths", "25 cm and 30 cm"], ["Wholesale MOQ", "100 pieces per design and color"], ["Regular lead time", "30 days from receipt of deposit"], ["Packaging", "Carton or shrink wrap"], ["OEM / private label", "Design, finish and packing evaluated against the request"], ["Container loading", "Planned against the approved product mix, packing and quantity"]],
@@ -679,9 +679,9 @@ function PvcCeilingProductPage({ locale }: { locale: Locale }) {
         locale={locale}
         eyebrow={es ? "Fabricante y proveedor B2B en China" : "China B2B manufacturer and supplier"}
         title={es ? "Fabricante de paneles de techo PVC en China para importadores y distribuidores" : "PVC Ceiling Panels Manufacturer in China for Importers and Distributors"}
-        body={es ? "SINOQI suministra paneles de techo PVC para importadores, distribuidores, mayoristas y comercios de materiales de construcción, con condiciones de compra confirmadas y revisión por pedido." : "SINOQI supplies PVC ceiling panels for importers, distributors, wholesalers and building-material dealers, with confirmed buying terms and order-specific review."}
+        body={es ? "SINOQI DECOR suministra paneles de techo PVC para importadores, distribuidores, mayoristas y comercios de materiales de construcción, con condiciones de compra confirmadas y revisión por pedido." : "SINOQI DECOR supplies PVC ceiling panels for importers, distributors, wholesalers and building-material dealers, with confirmed buying terms and order-specific review."}
         image={asset.pvc}
-        imageAlt={es ? "Trabajadores manipulando paneles de techo PVC en una línea de producción SINOQI" : "Workers handling PVC ceiling panels on a SINOQI production line"}
+        imageAlt={es ? "Trabajadores manipulando paneles de techo PVC en una línea de producción SINOQI DECOR" : "Workers handling PVC ceiling panels on a SINOQI DECOR production line"}
         chips={es ? ["Anchos habituales de 25/30 cm", "MOQ: 100 piezas por diseño y color", "Revisión OEM por pedido"] : ["25/30 cm regular widths", "MOQ: 100 pieces per design and color", "Order-specific OEM review"]}
         primaryLabel={es ? "Solicitar una cotización personalizada" : "Request a Custom Quote"}
         secondaryHref={quoteHref}
@@ -700,7 +700,7 @@ function PvcCeilingProductPage({ locale }: { locale: Locale }) {
               <SectionTitle
                 eyebrow={es ? "Programa de suministro B2B" : "B2B supply program"}
                 title={es ? "Paneles de techo PVC para programas mayoristas y de distribución" : "PVC Ceiling Panels for Wholesale and Distribution Programs"}
-                body={es ? "SINOQI integra fabricación y comercio para atender pedidos de importadores, distribuidores, mayoristas y comercios de materiales de construcción. Cada cotización confirma la configuración comercial antes de producción." : "SINOQI integrates manufacturing and trade to serve importers, distributors, wholesalers and building-material dealers. Each quotation confirms the commercial configuration before production."}
+                body={es ? "SINOQI DECOR integra fabricación y comercio para atender pedidos de importadores, distribuidores, mayoristas y comercios de materiales de construcción. Cada cotización confirma la configuración comercial antes de producción." : "SINOQI DECOR integrates manufacturing and trade to serve importers, distributors, wholesalers and building-material dealers. Each quotation confirms the commercial configuration before production."}
               />
               <ul className="check-list">
                 <li>{es ? "Anchos habituales, acabado, diseño y embalaje revisados por pedido" : "Regular widths, finish, design and packing reviewed per order"}</li>
@@ -751,7 +751,7 @@ function PvcCeilingProductPage({ locale }: { locale: Locale }) {
       </section>
       <section className="section section--dark">
         <div className="container split-feature split-feature--reverse">
-          <div className="split-feature__media"><Image src="/assets/pvc-production.jpg" alt={es ? "Línea de producción de paneles PVC en las instalaciones SINOQI" : "PVC panel production line at SINOQI facilities"} fill sizes="(max-width: 900px) 100vw, 48vw" /></div>
+          <div className="split-feature__media"><Image src="/assets/pvc-production.jpg" alt={es ? "Línea de producción de paneles PVC en las instalaciones SINOQI DECOR" : "PVC panel production line at SINOQI DECOR facilities"} fill sizes="(max-width: 900px) 100vw, 48vw" /></div>
           <div>
             <p className="eyebrow">{es ? "Coordinación del pedido" : "Order coordination"}</p>
             <h2>{es ? "Producción y coordinación de pedidos por contenedor" : "Production and Container-order Coordination"}</h2>
@@ -912,7 +912,7 @@ function WpcWallPanelPage() {
         locale="en"
         eyebrow="Indoor WPC wall panels · B2B supply from China"
         title="WPC wall panel manufacturer for importers and distributors"
-        body="Source decorative indoor WPC wall panels from SINOQI. Compare catalog-listed profiles and finishes, then confirm quantity, packing and customization requirements for your market."
+        body="Source decorative indoor WPC wall panels from SINOQI DECOR. Compare catalog-listed profiles and finishes, then confirm quantity, packing and customization requirements for your market."
         image="/assets/indoor-wpc-hero-production.jpg"
         imageAlt="Indoor WPC wall panels beside the production line"
         chips={["Import and distribution", "Interior feature walls", "Catalog-listed profiles"]}
@@ -927,7 +927,7 @@ function WpcWallPanelPage() {
             <SectionTitle
               eyebrow="WPC wall panel supplier"
               title="Indoor decorative wall panels prepared for B2B sourcing"
-              body="SINOQI supplies WPC wall panel profiles for importers, distributors, wholesalers and project buyers. The current catalog shows fluted profiles, wood-look references, neutral tones and solid-color directions for interior selection."
+              body="SINOQI DECOR supplies WPC wall panel profiles for importers, distributors, wholesalers and project buyers. The current catalog shows fluted profiles, wood-look references, neutral tones and solid-color directions for interior selection."
             />
             <ul className="check-list">
               <li>Profile and finish selected from catalog references or an approved sample</li>
@@ -997,11 +997,11 @@ function WpcWallPanelPage() {
 
       <section className="section section--dark">
         <div className="container split-feature split-feature--reverse">
-          <div className="split-feature__media"><Image src={asset.wpcProduction} alt="WPC wall panel production at SINOQI" fill sizes="(max-width: 900px) 100vw, 48vw" /></div>
+          <div className="split-feature__media"><Image src={asset.wpcProduction} alt="WPC wall panel production at SINOQI DECOR" fill sizes="(max-width: 900px) 100vw, 48vw" /></div>
           <div>
             <p className="eyebrow">Manufacturing and trade in one team</p>
             <h2>WPC wall panel supply coordinated from profile selection to container planning</h2>
-            <p>SINOQI coordinates manufacturing and export preparation from Hangzhou. The confirmed company figures—29,220 m², 110 employees and 300 × 40HQ per month—refer to capacity across the full product portfolio, not to WPC wall panels alone.</p>
+            <p>SINOQI DECOR manufactures in Haining, Jiaxing, and coordinates exports through its Hangzhou office. The confirmed company figures—29,220 m², 110 employees and 300 × 40HQ per month—refer to capacity across the full product portfolio, not to WPC wall panels alone.</p>
           <IndoorWpcPackingPhoto locale="en" />
             <div className="hero__actions">
               <Link className="button button--light" href={localizedPath("manufacturing", "en")}>View Manufacturing</Link>
@@ -1352,7 +1352,7 @@ function ManufacturingPage({ locale }: { locale: Locale }) {
   ];
   return (
     <>
-      <Hero locale={locale} eyebrow={tx(locale, shared.eyebrow)} title={es ? "Fabricación de materiales decorativos con soporte comercial" : "Decorative materials manufacturing with commercial support"} body={es ? "Instalaciones propias de SINOQI para producción, almacenamiento, preparación de pedidos y carga de contenedores." : "SINOQI-owned facilities for production, warehousing, order preparation and container loading."} image={asset.factory} imageAlt={es ? "Paneles de techo PVC en producción SINOQI" : "PVC ceiling panels in SINOQI production"} chips={es ? ["29.220 m²", "110 empleados", "300 × 40HQ/mes"] : ["29,220 m²", "110 employees", "300 × 40HQ/month"]} />
+      <Hero locale={locale} eyebrow={tx(locale, shared.eyebrow)} title={es ? "Fabricación de materiales decorativos con soporte comercial" : "Decorative materials manufacturing with commercial support"} body={es ? "Instalaciones propias de SINOQI DECOR para producción, almacenamiento, preparación de pedidos y carga de contenedores." : "SINOQI DECOR-owned facilities for production, warehousing, order preparation and container loading."} image={asset.factory} imageAlt={es ? "Paneles de techo PVC en producción SINOQI DECOR" : "PVC ceiling panels in SINOQI DECOR production"} chips={es ? ["29.220 m²", "110 empleados", "300 × 40HQ/mes"] : ["29,220 m²", "110 employees", "300 × 40HQ/month"]} />
       <FactStrip locale={locale} />
       <section className="section">
         <div className="container">
@@ -1524,8 +1524,8 @@ function AboutPage({ locale }: { locale: Locale }) {
   const es = locale === "es";
   return (
     <>
-      <Hero locale={locale} eyebrow="SINOQI" title={es ? "Industria y comercio integrados desde 1990" : "Integrated manufacturing and trade since 1990"} body={es ? "Ayudamos a distribuidores, importadores y compradores de proyectos a convertir requisitos de mercado en pedidos de materiales decorativos viables." : "We help distributors, importers and project buyers turn market requirements into workable decorative-material orders."} image={asset.factory} imageAlt={es ? "Paneles de techo PVC en producción SINOQI" : "PVC ceiling panels in SINOQI production"} chips={es ? ["Hangzhou, China", "Fabricación", "Comercio exterior"] : ["Hangzhou, China", "Manufacturing", "Export trade"]} />
-      <section className="section"><div className="container about-grid"><div><SectionTitle eyebrow={es ? "Nuestra función" : "Our role"} title={es ? "Conectar producto, producción y compra B2B" : "Connecting product, production and B2B buying"} body={es ? "Hangzhou Sinoqi Industry and Trade Co.,LTD opera con la marca SINOQI. La empresa integra fabricación y comercio para las líneas principales presentadas en este sitio." : "Hangzhou Sinoqi Industry and Trade Co.,LTD operates under the SINOQI brand. The company combines manufacturing and trade for the core product lines presented on this site."} /><p>{es ? "Nuestro enfoque es práctico: comprender el mercado, validar la configuración, confirmar las condiciones y coordinar producción, embalaje y carga." : "Our approach is practical: understand the market, validate the configuration, confirm terms, and coordinate production, packing and loading."}</p></div><div className="identity-card"><p>{es ? "Nombre legal" : "Legal entity"}</p><strong>{company.legalName}</strong><dl><div><dt>{es ? "Marca" : "Brand"}</dt><dd>{company.brand}</dd></div><div><dt>{es ? "Fundación" : "Established"}</dt><dd>1990</dd></div><div><dt>{es ? "Ubicación" : "Location"}</dt><dd>Hangzhou, Zhejiang, China</dd></div><div><dt>{es ? "Modelo" : "Model"}</dt><dd>{es ? "Industria y comercio integrados" : "Integrated manufacturing and trade"}</dd></div></dl></div></div></section>
+      <Hero locale={locale} eyebrow="SINOQI DECOR" title={es ? "Industria y comercio integrados desde 1990" : "Integrated manufacturing and trade since 1990"} body={es ? "Ayudamos a distribuidores, importadores y compradores de proyectos a convertir requisitos de mercado en pedidos de materiales decorativos viables." : "We help distributors, importers and project buyers turn market requirements into workable decorative-material orders."} image={asset.factory} imageAlt={es ? "Paneles de techo PVC en producción SINOQI DECOR" : "PVC ceiling panels in SINOQI DECOR production"} chips={es ? ["Fábrica en Haining, Jiaxing", "Oficina en Hangzhou", "Comercio exterior"] : ["Factory in Haining, Jiaxing", "Office in Hangzhou", "Export trade"]} />
+      <section className="section"><div className="container about-grid"><div><SectionTitle eyebrow={es ? "Nuestra función" : "Our role"} title={es ? "Conectar producto, producción y compra B2B" : "Connecting product, production and B2B buying"} body={es ? "Hangzhou Sinoqi Industry and Trade Co.,LTD opera con la marca SINOQI DECOR. La empresa integra fabricación y comercio para las líneas principales presentadas en este sitio." : "Hangzhou Sinoqi Industry and Trade Co.,LTD operates under the SINOQI DECOR brand. The company combines manufacturing and trade for the core product lines presented on this site."} /><p>{es ? "Nuestro enfoque es práctico: comprender el mercado, validar la configuración, confirmar las condiciones y coordinar producción, embalaje y carga." : "Our approach is practical: understand the market, validate the configuration, confirm terms, and coordinate production, packing and loading."}</p></div><div className="identity-card"><p>{es ? "Nombre legal" : "Legal entity"}</p><strong>{company.legalName}</strong><dl><div><dt>{es ? "Marca" : "Brand"}</dt><dd>{company.brand}</dd></div><div><dt>{es ? "Fundación" : "Established"}</dt><dd>1990</dd></div><div><dt>{es ? "Fábrica" : "Factory"}</dt><dd>{company.factoryAddress}</dd></div><div><dt>{es ? "Oficina" : "Office"}</dt><dd>{company.address}</dd></div><div><dt>{es ? "Modelo" : "Model"}</dt><dd>{es ? "Industria y comercio integrados" : "Integrated manufacturing and trade"}</dd></div></dl></div></div></section>
       <FactStrip locale={locale} />
       <section className="section">
         <div className="container">
@@ -1540,7 +1540,7 @@ function AboutPage({ locale }: { locale: Locale }) {
       <section className="section section--dark">
         <div className="container split-feature split-feature--reverse">
           <div className="split-feature__media">
-            <Image src={asset.loading} alt={es ? "Preparación y carga de pedidos SINOQI" : "SINOQI order preparation and loading"} fill sizes="(max-width: 900px) 100vw, 48vw" />
+            <Image src={asset.loading} alt={es ? "Preparación y carga de pedidos SINOQI DECOR" : "SINOQI DECOR order preparation and loading"} fill sizes="(max-width: 900px) 100vw, 48vw" />
           </div>
           <div>
             <p className="eyebrow">{es ? "Calidad y documentación" : "Quality and documentation"}</p>
@@ -1607,7 +1607,7 @@ function DownloadPage({ locale }: { locale: Locale }) {
       <section className="page-hero">
         <div className="container page-hero__inner">
           <p className="eyebrow">{es ? "Catálogo de producto" : "Product catalog"}</p>
-          <h1>{es ? "Reciba el catálogo PVC y WPC de SINOQI" : "Receive the SINOQI PVC and WPC catalog"}</h1>
+          <h1>{es ? "Reciba el catálogo PVC y WPC de SINOQI DECOR" : "Receive the SINOQI DECOR PVC and WPC catalog"}</h1>
           <p>{es ? "Complete sus datos y enviaremos por email el catálogo bilingüe EN+ES confirmado para publicación." : "Complete your details and we will email the bilingual EN+ES catalog confirmed for public distribution."}</p>
         </div>
       </section>
@@ -1615,7 +1615,7 @@ function DownloadPage({ locale }: { locale: Locale }) {
         <div className="container catalog-layout">
           <div className="catalog-preview">
             <div className="catalog-preview__image">
-              <Image src={asset.catalogCover} alt={es ? "Portada del catálogo PVC y WPC de SINOQI" : "SINOQI PVC and WPC catalog cover"} fill priority sizes="(max-width: 800px) 100vw, 42vw" />
+              <Image src={asset.catalogCover} alt={es ? "Portada del catálogo PVC y WPC de SINOQI DECOR" : "SINOQI DECOR PVC and WPC catalog cover"} fill priority sizes="(max-width: 800px) 100vw, 42vw" />
             </div>
             <div className="catalog-preview__copy">
               <p className="eyebrow">PDF · EN + ES</p>
@@ -1665,7 +1665,7 @@ function BlogPage({ locale }: { locale: Locale }) {
             {visiblePosts.map((post, index) => (
               <article className="blog-card" key={post.slug}>
                 <Link className="blog-card__image" href={localizedBlogPostPath(post.slug, locale)}>
-                  <Image src={post.cover ?? asset.pvc} alt={post.coverAlt?.[locale] ?? (es ? "Paneles de techo PVC SINOQI" : "SINOQI PVC ceiling panels")} fill priority={index === 0} sizes="(max-width: 760px) 100vw, 48vw" />
+                  <Image src={post.cover ?? asset.pvc} alt={post.coverAlt?.[locale] ?? (es ? "Paneles de techo PVC SINOQI DECOR" : "SINOQI DECOR PVC ceiling panels")} fill priority={index === 0} sizes="(max-width: 760px) 100vw, 48vw" />
                 </Link>
                 <div className="blog-card__body">
                   <div className="blog-meta"><span>{post.category[locale]}</span><span>{post.readingTime[locale]}</span></div>
@@ -1688,7 +1688,7 @@ function ContactPage({ locale }: { locale: Locale }) {
   return (
     <>
       <section className="page-hero page-hero--contact"><div className="container page-hero__inner"><p className="eyebrow">{es ? "Contacto B2B" : "B2B contact"}</p><h1>{es ? "Solicite una cotización basada en su necesidad real" : "Request a quote based on your actual requirement"}</h1><p>{es ? "Producto, cantidad, mercado, medidas y acabado: cuanto más contexto comparta, más útil será nuestra primera respuesta." : "Product, quantity, market, size and finish: the more context you share, the more useful our first response will be."}</p></div></section>
-      <section className="section" id="inquiry"><div className="container contact-layout"><div className="contact-panel"><p className="eyebrow">SINOQI</p><h2>{es ? "Hable con Catherine" : "Talk to Catherine"}</h2><p>{es ? "Nuestro objetivo es responder en un día laborable." : "Our target is to reply within one business day."}</p><div className="contact-list"><a href={`mailto:${company.email}`}><span>{es ? "Correo" : "Email"}</span><strong>{company.email}</strong></a><a href={`tel:${company.phoneHref}`}><span>{es ? "Teléfono" : "Phone"}</span><strong>{company.phone}</strong></a><a href={company.whatsappHref} rel="noreferrer" target="_blank"><span>WhatsApp</span><strong>{company.phone}</strong></a><div><span>{es ? "Horario" : "Working hours"}</span><strong>{company.workingHours[locale]}</strong></div><div><span>{es ? "Dirección" : "Address"}</span><strong>{company.address}</strong><a className="map-link" href={company.googleMaps} rel="noreferrer" target="_blank">{es ? "Ver en Google Maps ↗" : "View on Google Maps ↗"}</a></div></div><div className="sample-note" id="sample-policy"><strong>{es ? "Política de muestras" : "Sample policy"}</strong><p>{es ? "La muestra es gratuita para compradores interesados; el coste de mensajería corre a cargo del comprador." : "The sample is free for interested buyers; the buyer covers the courier cost."}</p></div></div><div><SectionTitle eyebrow={es ? "Formulario de consulta" : "Inquiry form"} title={es ? "Prepare su solicitud" : "Prepare your request"} body={es ? "Los campos marcados con * son obligatorios. Envíe sus requisitos y nuestro equipo responderá en un día laborable." : "Fields marked * are required. Send your requirements and our team will reply within one business day."} /><ContactInquiryForm locale={locale} /></div></div></section>
+      <section className="section" id="inquiry"><div className="container contact-layout"><div className="contact-panel"><p className="eyebrow">SINOQI DECOR</p><h2>{es ? "Hable con Catherine" : "Talk to Catherine"}</h2><p>{es ? "Nuestro objetivo es responder en un día laborable." : "Our target is to reply within one business day."}</p><div className="contact-list"><a href={`mailto:${company.email}`}><span>{es ? "Correo" : "Email"}</span><strong>{company.email}</strong></a><a href={`tel:${company.phoneHref}`}><span>{es ? "Teléfono" : "Phone"}</span><strong>{company.phone}</strong></a><a href={company.whatsappHref} rel="noreferrer" target="_blank"><span>WhatsApp</span><strong>{company.phone}</strong></a><div><span>{es ? "Horario" : "Working hours"}</span><strong>{company.workingHours[locale]}</strong></div><div><span>{es ? "Fábrica" : "Factory"}</span><strong>{company.factoryAddress}</strong></div><div><span>{es ? "Oficina" : "Office"}</span><strong>{company.address}</strong><a className="map-link" href={company.googleMaps} rel="noreferrer" target="_blank">{es ? "Ver en Google Maps ↗" : "View on Google Maps ↗"}</a></div></div><div className="sample-note" id="sample-policy"><strong>{es ? "Política de muestras" : "Sample policy"}</strong><p>{es ? "La muestra es gratuita para compradores interesados; el coste de mensajería corre a cargo del comprador." : "The sample is free for interested buyers; the buyer covers the courier cost."}</p></div></div><div><SectionTitle eyebrow={es ? "Formulario de consulta" : "Inquiry form"} title={es ? "Prepare su solicitud" : "Prepare your request"} body={es ? "Los campos marcados con * son obligatorios. Envíe sus requisitos y nuestro equipo responderá en un día laborable." : "Fields marked * are required. Send your requirements and our team will reply within one business day."} /><ContactInquiryForm locale={locale} /></div></div></section>
     </>
   );
 }

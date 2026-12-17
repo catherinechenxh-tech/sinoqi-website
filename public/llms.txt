@@ -1,10 +1,10 @@
-# SINOQI
+# SINOQI DECOR
 # Hangzhou Sinoqi Industry and Trade Co.,LTD
 # Decorative materials manufacturer since 1990
 # https://www.sqdecor.com
 
 ## About
-SINOQI is an integrated manufacturing and trading company based in Hangzhou, China, specializing in decorative building materials for B2B distributors, importers, wholesalers, and project buyers. Founded in 1990, the company operates a 29,220 m² factory with 110 employees and a capacity of 300 × 40HQ containers per month across four product lines.
+SINOQI DECOR is an integrated manufacturing and trading company with manufacturing in Haining, Jiaxing, and an office in Hangzhou, China, specializing in decorative building materials for B2B distributors, importers, wholesalers, and project buyers. Founded in 1990, the company operates a 29,220 m² factory with 110 employees and a capacity of 300 × 40HQ containers per month across four product lines.
 
 ## Products (English)
 - PVC Ceiling Panels: https://www.sqdecor.com/en/pvc-ceiling-panel/
@@ -34,7 +34,7 @@ SINOQI is an integrated manufacturing and trading company based in Hangzhou, Chi
 - Colores para un primer contenedor: https://www.sqdecor.com/blog/como-elegir-colores-cielo-raso-pvc-primer-contenedor/
 
 ## Company (English)
-- About SINOQI: https://www.sqdecor.com/en/about/
+- About SINOQI DECOR: https://www.sqdecor.com/en/about/
 - Manufacturing Capability: https://www.sqdecor.com/en/manufacturing/
 - Applications: https://www.sqdecor.com/en/applications/
 - FAQ: https://www.sqdecor.com/en/faq/
@@ -42,7 +42,7 @@ SINOQI is an integrated manufacturing and trading company based in Hangzhou, Chi
 - Catalog Request: https://www.sqdecor.com/en/download/
 
 ## Company (Spanish)
-- Sobre SINOQI: https://www.sqdecor.com/about/
+- Sobre SINOQI DECOR: https://www.sqdecor.com/about/
 - Fabricación: https://www.sqdecor.com/manufacturing/
 - Aplicaciones: https://www.sqdecor.com/applications/
 - FAQ: https://www.sqdecor.com/faq/
